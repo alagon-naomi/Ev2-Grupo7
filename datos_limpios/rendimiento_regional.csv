@@ -1,0 +1,2574 @@
+﻿region,anio,cultivo,rendimiento_kg_ha,periodo,condicion_clima
+Amazonas,2022,Ajo,5171.4,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Ajo,5940.0,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Ajo,5533.3,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Ajo,6714.3,Ene-Dic,2025: Neutro
+Amazonas,2026,Ajo,5600.0,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Ajo,5635.5,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Ajo,5062.5,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Ajo,6642.4,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Ajo,7372.0,Ene-Dic,2025: Neutro
+Apurímac,2026,Ajo,8199.5,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Ajo,14542.9,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Ajo,13063.9,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Ajo,14493.5,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Ajo,13166.2,Ene-Dic,2025: Neutro
+Arequipa,2026,Ajo,13496.6,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Ajo,4588.2,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Ajo,5135.4,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Ajo,5408.8,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Ajo,5832.9,Ene-Dic,2025: Neutro
+Ayacucho,2026,Ajo,5960.1,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Ajo,6277.6,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Ajo,6011.7,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Ajo,6287.6,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Ajo,6245.9,Ene-Dic,2025: Neutro
+Cajamarca,2026,Ajo,6922.3,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Ajo,7000.7,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Ajo,5701.4,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Ajo,6554.2,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Ajo,6784.3,Ene-Dic,2025: Neutro
+Huancavelica,2026,Ajo,6343.7,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Ajo,6000.0,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Ajo,6106.7,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Ajo,5818.2,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Ajo,6470.6,Ene-Dic,2025: Neutro
+Huánuco,2026,Ajo,6016.7,Ene-Set,2026: Actual (Ene-Set)
+Ica,2023,Ajo,4250.0,Ene-Dic,2023: El Niño Fuerte
+Ica,2024,Ajo,12000.0,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Ajo,11260.0,Ene-Dic,2025: Neutro
+Ica,2026,Ajo,4135.0,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Ajo,9681.0,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Ajo,10287.7,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Ajo,10377.7,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Ajo,10617.3,Ene-Dic,2025: Neutro
+Junín,2026,Ajo,11033.2,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Ajo,8181.6,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Ajo,7567.3,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Ajo,7477.5,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Ajo,9704.3,Ene-Dic,2025: Neutro
+La Libertad,2026,Ajo,9207.1,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Ajo,10606.0,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Ajo,9959.6,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Ajo,10320.4,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Ajo,11181.1,Ene-Dic,2025: Neutro
+Lima,2026,Ajo,8585.9,Ene-Set,2026: Actual (Ene-Set)
+Lima Metropolitana,2022,Ajo,6236.1,Ene-Dic,2022: Neutro / La Niña
+Lima Metropolitana,2023,Ajo,6164.6,Ene-Dic,2023: El Niño Fuerte
+Lima Metropolitana,2024,Ajo,7830.0,Ene-Dic,2024: Transición a Neutro
+Lima Metropolitana,2025,Ajo,5750.0,Ene-Dic,2025: Neutro
+Lima Metropolitana,2026,Ajo,7314.3,Ene-Set,2026: Actual (Ene-Set)
+Moquegua,2022,Ajo,6547.7,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2023,Ajo,7417.5,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Ajo,6020.0,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Ajo,3810.6,Ene-Dic,2025: Neutro
+Moquegua,2026,Ajo,8840.9,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Ajo,11539.5,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Ajo,10695.9,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Ajo,11558.9,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Ajo,11008.2,Ene-Dic,2025: Neutro
+Nacional,2026,Ajo,9558.2,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Ajo,1066.7,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Ajo,640.0,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Ajo,600.0,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Ajo,3480.0,Ene-Dic,2025: Neutro
+Pasco,2026,Ajo,1520.0,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Ajo,2378.2,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Ajo,2632.1,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Ajo,3478.0,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Ajo,4000.0,Ene-Dic,2025: Neutro
+Piura,2026,Ajo,5111.1,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Ajo,8186.4,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Ajo,6040.0,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Ajo,10272.7,Ene-Dic,2024: Transición a Neutro
+Puno,2025,Ajo,8125.0,Ene-Dic,2025: Neutro
+Puno,2026,Ajo,8242.1,Ene-Set,2026: Actual (Ene-Set)
+Tacna,2022,Ajo,9791.7,Ene-Dic,2022: Neutro / La Niña
+Tacna,2023,Ajo,10894.7,Ene-Dic,2023: El Niño Fuerte
+Tacna,2024,Ajo,11076.9,Ene-Dic,2024: Transición a Neutro
+Tacna,2025,Ajo,11083.3,Ene-Dic,2025: Neutro
+Tacna,2026,Ajo,8714.3,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Ajo,5236.1,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Ajo,5357.1,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Ajo,5291.7,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Ajo,5421.1,Ene-Dic,2025: Neutro
+Áncash,2026,Ajo,5294.1,Ene-Set,2026: Actual (Ene-Set)
+Amazonas,2022,Ají,6132.0,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Ají,5207.2,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Ají,5334.9,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Ají,5120.0,Ene-Dic,2025: Neutro
+Amazonas,2026,Ají,4983.6,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Ají,3472.2,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Ají,3977.3,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Ají,3833.3,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Ají,3461.5,Ene-Dic,2025: Neutro
+Apurímac,2026,Ají,4000.0,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Ají,4358.5,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Ají,4068.9,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Ají,4110.1,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Ají,4087.7,Ene-Dic,2025: Neutro
+Arequipa,2026,Ají,4180.1,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Ají,2954.5,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Ají,3000.0,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Ají,3381.0,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Ají,4291.7,Ene-Dic,2025: Neutro
+Ayacucho,2026,Ají,4578.9,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Ají,6497.3,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Ají,6511.5,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Ají,6391.9,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Ají,6350.0,Ene-Dic,2025: Neutro
+Cajamarca,2026,Ají,6457.9,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Ají,4609.7,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Ají,4428.8,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Ají,4390.4,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Ají,5710.8,Ene-Dic,2025: Neutro
+Huánuco,2026,Ají,3238.1,Ene-Set,2026: Actual (Ene-Set)
+Ica,2022,Ají,22723.9,Ene-Dic,2022: Neutro / La Niña
+Ica,2023,Ají,37477.0,Ene-Dic,2023: El Niño Fuerte
+Ica,2024,Ají,31518.7,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Ají,23768.7,Ene-Dic,2025: Neutro
+Ica,2026,Ají,23503.1,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Ají,6252.4,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Ají,5915.6,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Ají,6275.4,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Ají,6318.7,Ene-Dic,2025: Neutro
+Junín,2026,Ají,6436.4,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Ají,24021.3,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Ají,23984.1,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Ají,25460.5,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Ají,24721.6,Ene-Dic,2025: Neutro
+La Libertad,2026,Ají,24831.4,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2023,Ají,6337.5,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Ají,5047.3,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2026,Ají,4250.0,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Ají,8718.3,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Ají,8809.0,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Ají,9457.3,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Ají,9383.0,Ene-Dic,2025: Neutro
+Lima,2026,Ají,11058.4,Ene-Set,2026: Actual (Ene-Set)
+Lima Metropolitana,2022,Ají,18635.6,Ene-Dic,2022: Neutro / La Niña
+Lima Metropolitana,2023,Ají,17090.3,Ene-Dic,2023: El Niño Fuerte
+Lima Metropolitana,2024,Ají,17018.9,Ene-Dic,2024: Transición a Neutro
+Lima Metropolitana,2025,Ají,16540.6,Ene-Dic,2025: Neutro
+Lima Metropolitana,2026,Ají,16885.5,Ene-Set,2026: Actual (Ene-Set)
+Loreto,2022,Ají,1735.4,Ene-Dic,2022: Neutro / La Niña
+Loreto,2023,Ají,1742.1,Ene-Dic,2023: El Niño Fuerte
+Loreto,2024,Ají,1761.0,Ene-Dic,2024: Transición a Neutro
+Loreto,2025,Ají,1753.8,Ene-Dic,2025: Neutro
+Loreto,2026,Ají,1716.0,Ene-Set,2026: Actual (Ene-Set)
+Moquegua,2023,Ají,12000.0,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Ají,12000.0,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Ají,3500.0,Ene-Dic,2025: Neutro
+Moquegua,2026,Ají,9805.9,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Ají,10238.4,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Ají,12249.6,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Ají,11265.4,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Ají,10763.5,Ene-Dic,2025: Neutro
+Nacional,2026,Ají,12039.4,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Ají,16085.6,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Ají,17387.7,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Ají,21010.0,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Ají,21243.0,Ene-Dic,2025: Neutro
+Pasco,2026,Ají,21158.3,Ene-Set,2026: Actual (Ene-Set)
+San Martín,2022,Ají,26275.9,Ene-Dic,2022: Neutro / La Niña
+San Martín,2023,Ají,25000.0,Ene-Dic,2023: El Niño Fuerte
+San Martín,2024,Ají,25000.0,Ene-Dic,2024: Transición a Neutro
+Tacna,2022,Ají,11208.9,Ene-Dic,2022: Neutro / La Niña
+Tacna,2023,Ají,11467.5,Ene-Dic,2023: El Niño Fuerte
+Tacna,2024,Ají,10204.4,Ene-Dic,2024: Transición a Neutro
+Tacna,2025,Ají,11537.6,Ene-Dic,2025: Neutro
+Tacna,2026,Ají,11574.2,Ene-Set,2026: Actual (Ene-Set)
+Tumbes,2022,Ají,5361.9,Ene-Dic,2022: Neutro / La Niña
+Tumbes,2023,Ají,3845.5,Ene-Dic,2023: El Niño Fuerte
+Tumbes,2024,Ají,7500.0,Ene-Dic,2024: Transición a Neutro
+Tumbes,2026,Ají,4000.0,Ene-Set,2026: Actual (Ene-Set)
+Ucayali,2022,Ají,4088.6,Ene-Dic,2022: Neutro / La Niña
+Ucayali,2023,Ají,3488.9,Ene-Dic,2023: El Niño Fuerte
+Ucayali,2024,Ají,3815.6,Ene-Dic,2024: Transición a Neutro
+Ucayali,2025,Ají,3728.6,Ene-Dic,2025: Neutro
+Ucayali,2026,Ají,5171.4,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Ají,5279.5,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Ají,5197.1,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Ají,5246.8,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Ají,5329.5,Ene-Dic,2025: Neutro
+Áncash,2026,Ají,5277.0,Ene-Set,2026: Actual (Ene-Set)
+Amazonas,2022,Arroz cáscara,9100.3,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Arroz cáscara,9000.1,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Arroz cáscara,8969.0,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Arroz cáscara,9012.6,Ene-Dic,2025: Neutro
+Amazonas,2026,Arroz cáscara,8985.2,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Arroz cáscara,13521.7,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Arroz cáscara,13321.8,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Arroz cáscara,13497.1,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Arroz cáscara,13683.9,Ene-Dic,2025: Neutro
+Arequipa,2026,Arroz cáscara,13013.9,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Arroz cáscara,3000.0,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2022,Arroz cáscara,8017.1,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Arroz cáscara,7982.0,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Arroz cáscara,7995.7,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Arroz cáscara,8160.7,Ene-Dic,2025: Neutro
+Cajamarca,2026,Arroz cáscara,8381.0,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Arroz cáscara,1907.0,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Arroz cáscara,1972.3,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Arroz cáscara,1987.4,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Arroz cáscara,919.3,Ene-Dic,2025: Neutro
+Cusco,2026,Arroz cáscara,2001.8,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Arroz cáscara,6409.3,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Arroz cáscara,6720.4,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Arroz cáscara,7137.0,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Arroz cáscara,7438.9,Ene-Dic,2025: Neutro
+Huánuco,2026,Arroz cáscara,7540.7,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Arroz cáscara,3043.5,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Arroz cáscara,3208.4,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Arroz cáscara,3200.0,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Arroz cáscara,3117.0,Ene-Dic,2025: Neutro
+Junín,2026,Arroz cáscara,3082.2,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Arroz cáscara,10771.2,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Arroz cáscara,10716.0,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Arroz cáscara,11011.7,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Arroz cáscara,10953.6,Ene-Dic,2025: Neutro
+La Libertad,2026,Arroz cáscara,10764.9,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Arroz cáscara,9197.0,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Arroz cáscara,8591.3,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Arroz cáscara,8597.1,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Arroz cáscara,9848.5,Ene-Dic,2025: Neutro
+Lambayeque,2026,Arroz cáscara,9589.3,Ene-Set,2026: Actual (Ene-Set)
+Loreto,2022,Arroz cáscara,2916.5,Ene-Dic,2022: Neutro / La Niña
+Loreto,2023,Arroz cáscara,2922.9,Ene-Dic,2023: El Niño Fuerte
+Loreto,2024,Arroz cáscara,2921.1,Ene-Dic,2024: Transición a Neutro
+Loreto,2025,Arroz cáscara,2928.3,Ene-Dic,2025: Neutro
+Loreto,2026,Arroz cáscara,2903.8,Ene-Set,2026: Actual (Ene-Set)
+Madre de Dios,2022,Arroz cáscara,4066.0,Ene-Dic,2022: Neutro / La Niña
+Madre de Dios,2023,Arroz cáscara,3778.7,Ene-Dic,2023: El Niño Fuerte
+Madre de Dios,2024,Arroz cáscara,3393.1,Ene-Dic,2024: Transición a Neutro
+Madre de Dios,2025,Arroz cáscara,3663.6,Ene-Dic,2025: Neutro
+Madre de Dios,2026,Arroz cáscara,2871.2,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Arroz cáscara,8324.7,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Arroz cáscara,8086.4,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Arroz cáscara,8203.7,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Arroz cáscara,8477.9,Ene-Dic,2025: Neutro
+Nacional,2026,Arroz cáscara,8748.6,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Arroz cáscara,1600.5,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Arroz cáscara,1625.2,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Arroz cáscara,1970.1,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Arroz cáscara,2046.2,Ene-Dic,2025: Neutro
+Pasco,2026,Arroz cáscara,2047.4,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Arroz cáscara,9586.9,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Arroz cáscara,9071.6,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Arroz cáscara,9267.6,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Arroz cáscara,9989.6,Ene-Dic,2025: Neutro
+Piura,2026,Arroz cáscara,9854.8,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Arroz cáscara,1843.8,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Arroz cáscara,1727.3,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Arroz cáscara,1200.0,Ene-Dic,2024: Transición a Neutro
+San Martín,2022,Arroz cáscara,7831.5,Ene-Dic,2022: Neutro / La Niña
+San Martín,2023,Arroz cáscara,7847.6,Ene-Dic,2023: El Niño Fuerte
+San Martín,2024,Arroz cáscara,7871.0,Ene-Dic,2024: Transición a Neutro
+San Martín,2025,Arroz cáscara,7884.4,Ene-Dic,2025: Neutro
+San Martín,2026,Arroz cáscara,7854.3,Ene-Set,2026: Actual (Ene-Set)
+Tumbes,2022,Arroz cáscara,8023.1,Ene-Dic,2022: Neutro / La Niña
+Tumbes,2023,Arroz cáscara,7056.7,Ene-Dic,2023: El Niño Fuerte
+Tumbes,2024,Arroz cáscara,8804.4,Ene-Dic,2024: Transición a Neutro
+Tumbes,2025,Arroz cáscara,8579.3,Ene-Dic,2025: Neutro
+Tumbes,2026,Arroz cáscara,8376.2,Ene-Set,2026: Actual (Ene-Set)
+Ucayali,2022,Arroz cáscara,6871.5,Ene-Dic,2022: Neutro / La Niña
+Ucayali,2023,Arroz cáscara,5893.7,Ene-Dic,2023: El Niño Fuerte
+Ucayali,2024,Arroz cáscara,5205.7,Ene-Dic,2024: Transición a Neutro
+Ucayali,2025,Arroz cáscara,5256.5,Ene-Dic,2025: Neutro
+Ucayali,2026,Arroz cáscara,5325.9,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Arroz cáscara,10768.8,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Arroz cáscara,12305.8,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Arroz cáscara,12358.6,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Arroz cáscara,12185.8,Ene-Dic,2025: Neutro
+Áncash,2026,Arroz cáscara,12232.1,Ene-Set,2026: Actual (Ene-Set)
+Amazonas,2022,Arveja grano seco,664.9,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Arveja grano seco,666.2,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Arveja grano seco,659.6,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Arveja grano seco,687.7,Ene-Dic,2025: Neutro
+Amazonas,2026,Arveja grano seco,581.7,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Arveja grano seco,2105.6,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Arveja grano seco,2214.0,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Arveja grano seco,2108.2,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Arveja grano seco,2251.6,Ene-Dic,2025: Neutro
+Apurímac,2026,Arveja grano seco,2557.2,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Arveja grano seco,1606.7,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Arveja grano seco,1596.2,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Arveja grano seco,1751.1,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Arveja grano seco,2654.6,Ene-Dic,2025: Neutro
+Arequipa,2026,Arveja grano seco,1756.1,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Arveja grano seco,1344.2,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Arveja grano seco,1623.3,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Arveja grano seco,1892.2,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Arveja grano seco,2209.1,Ene-Dic,2025: Neutro
+Ayacucho,2026,Arveja grano seco,2430.1,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Arveja grano seco,936.3,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Arveja grano seco,954.1,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Arveja grano seco,1101.4,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Arveja grano seco,1076.3,Ene-Dic,2025: Neutro
+Cajamarca,2026,Arveja grano seco,967.1,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Arveja grano seco,1404.4,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Arveja grano seco,1365.7,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Arveja grano seco,1365.8,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Arveja grano seco,1518.4,Ene-Dic,2025: Neutro
+Cusco,2026,Arveja grano seco,1954.0,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Arveja grano seco,1722.5,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Arveja grano seco,1756.6,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Arveja grano seco,1955.0,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Arveja grano seco,1945.9,Ene-Dic,2025: Neutro
+Huancavelica,2026,Arveja grano seco,1958.8,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Arveja grano seco,1349.5,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Arveja grano seco,1378.4,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Arveja grano seco,1397.4,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Arveja grano seco,1426.7,Ene-Dic,2025: Neutro
+Huánuco,2026,Arveja grano seco,1359.6,Ene-Set,2026: Actual (Ene-Set)
+Ica,2025,Arveja grano seco,4500.0,Ene-Dic,2025: Neutro
+Junín,2022,Arveja grano seco,2155.6,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Arveja grano seco,2163.2,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Arveja grano seco,2390.2,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Arveja grano seco,2425.9,Ene-Dic,2025: Neutro
+Junín,2026,Arveja grano seco,2405.7,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Arveja grano seco,1172.0,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Arveja grano seco,1177.4,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Arveja grano seco,1301.1,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Arveja grano seco,1436.1,Ene-Dic,2025: Neutro
+La Libertad,2026,Arveja grano seco,1452.7,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Arveja grano seco,894.8,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Arveja grano seco,844.3,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Arveja grano seco,914.3,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Arveja grano seco,1118.6,Ene-Dic,2025: Neutro
+Lambayeque,2026,Arveja grano seco,978.5,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Arveja grano seco,2669.2,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Arveja grano seco,2893.3,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Arveja grano seco,2425.5,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Arveja grano seco,2853.6,Ene-Dic,2025: Neutro
+Lima,2026,Arveja grano seco,2252.5,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Arveja grano seco,1146.1,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Arveja grano seco,1160.2,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Arveja grano seco,1327.7,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Arveja grano seco,1410.9,Ene-Dic,2025: Neutro
+Nacional,2026,Arveja grano seco,1445.4,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Arveja grano seco,801.3,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Arveja grano seco,1460.6,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Arveja grano seco,1404.6,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Arveja grano seco,716.1,Ene-Dic,2025: Neutro
+Pasco,2026,Arveja grano seco,731.1,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Arveja grano seco,754.6,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Arveja grano seco,694.9,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Arveja grano seco,719.5,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Arveja grano seco,820.5,Ene-Dic,2025: Neutro
+Piura,2026,Arveja grano seco,901.8,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Arveja grano seco,968.5,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Arveja grano seco,588.0,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Arveja grano seco,963.0,Ene-Dic,2024: Transición a Neutro
+Puno,2025,Arveja grano seco,968.0,Ene-Dic,2025: Neutro
+Puno,2026,Arveja grano seco,1043.2,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Arveja grano seco,998.0,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Arveja grano seco,1013.7,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Arveja grano seco,1038.5,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Arveja grano seco,1054.3,Ene-Dic,2025: Neutro
+Amazonas,2022,Arveja verde,2553.6,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Arveja verde,2744.0,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Arveja verde,2760.1,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Arveja verde,2841.0,Ene-Dic,2025: Neutro
+Amazonas,2026,Arveja verde,2722.4,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Arveja verde,3797.5,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Arveja verde,3757.8,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Arveja verde,3844.4,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Arveja verde,3917.9,Ene-Dic,2025: Neutro
+Apurímac,2026,Arveja verde,3883.8,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Arveja verde,9062.1,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Arveja verde,8925.4,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Arveja verde,8379.3,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Arveja verde,8340.4,Ene-Dic,2025: Neutro
+Arequipa,2026,Arveja verde,8144.8,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Arveja verde,3250.4,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Arveja verde,3082.1,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Arveja verde,3442.5,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Arveja verde,4014.1,Ene-Dic,2025: Neutro
+Ayacucho,2026,Arveja verde,4228.3,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Arveja verde,1962.7,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Arveja verde,1849.1,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Arveja verde,2025.4,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Arveja verde,1962.0,Ene-Dic,2025: Neutro
+Cajamarca,2026,Arveja verde,2259.0,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Arveja verde,5998.2,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Arveja verde,5610.2,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Arveja verde,5825.2,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Arveja verde,4024.5,Ene-Dic,2025: Neutro
+Cusco,2026,Arveja verde,6426.2,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Arveja verde,4166.7,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Arveja verde,4216.7,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Arveja verde,5209.6,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Arveja verde,5393.3,Ene-Dic,2025: Neutro
+Huancavelica,2026,Arveja verde,4903.3,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Arveja verde,6423.2,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Arveja verde,7065.0,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Arveja verde,6154.6,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Arveja verde,6084.7,Ene-Dic,2025: Neutro
+Huánuco,2026,Arveja verde,6005.4,Ene-Set,2026: Actual (Ene-Set)
+Ica,2022,Arveja verde,3553.2,Ene-Dic,2022: Neutro / La Niña
+Ica,2023,Arveja verde,3260.9,Ene-Dic,2023: El Niño Fuerte
+Ica,2024,Arveja verde,3240.6,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Arveja verde,3600.9,Ene-Dic,2025: Neutro
+Ica,2026,Arveja verde,3555.4,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Arveja verde,7323.7,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Arveja verde,7578.4,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Arveja verde,8091.3,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Arveja verde,8678.1,Ene-Dic,2025: Neutro
+Junín,2026,Arveja verde,8898.8,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Arveja verde,3355.2,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Arveja verde,3372.1,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Arveja verde,3777.5,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Arveja verde,4030.3,Ene-Dic,2025: Neutro
+La Libertad,2026,Arveja verde,4236.6,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Arveja verde,2571.8,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Arveja verde,2692.8,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Arveja verde,2814.6,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Arveja verde,2345.0,Ene-Dic,2025: Neutro
+Lambayeque,2026,Arveja verde,2398.4,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Arveja verde,4990.2,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Arveja verde,5052.6,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Arveja verde,5228.6,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Arveja verde,4759.6,Ene-Dic,2025: Neutro
+Lima,2026,Arveja verde,4496.0,Ene-Set,2026: Actual (Ene-Set)
+Lima Metropolitana,2022,Arveja verde,6016.9,Ene-Dic,2022: Neutro / La Niña
+Lima Metropolitana,2023,Arveja verde,5379.4,Ene-Dic,2023: El Niño Fuerte
+Lima Metropolitana,2024,Arveja verde,5916.7,Ene-Dic,2024: Transición a Neutro
+Lima Metropolitana,2025,Arveja verde,4810.0,Ene-Dic,2025: Neutro
+Lima Metropolitana,2026,Arveja verde,6200.0,Ene-Set,2026: Actual (Ene-Set)
+Moquegua,2022,Arveja verde,4278.5,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2023,Arveja verde,4440.7,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Arveja verde,7345.3,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Arveja verde,8133.1,Ene-Dic,2025: Neutro
+Moquegua,2026,Arveja verde,4889.8,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Arveja verde,3920.3,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Arveja verde,3923.4,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Arveja verde,4221.8,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Arveja verde,4322.0,Ene-Dic,2025: Neutro
+Nacional,2026,Arveja verde,4279.8,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Arveja verde,3543.2,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Arveja verde,3392.8,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Arveja verde,3231.4,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Arveja verde,3505.5,Ene-Dic,2025: Neutro
+Pasco,2026,Arveja verde,3496.6,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Arveja verde,2042.0,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Arveja verde,2036.1,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Arveja verde,2051.5,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Arveja verde,2322.2,Ene-Dic,2025: Neutro
+Piura,2026,Arveja verde,2510.4,Ene-Set,2026: Actual (Ene-Set)
+Tacna,2022,Arveja verde,7095.2,Ene-Dic,2022: Neutro / La Niña
+Tacna,2023,Arveja verde,6888.9,Ene-Dic,2023: El Niño Fuerte
+Tacna,2024,Arveja verde,7170.2,Ene-Dic,2024: Transición a Neutro
+Tacna,2025,Arveja verde,7083.3,Ene-Dic,2025: Neutro
+Tacna,2026,Arveja verde,7000.0,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Arveja verde,3659.5,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Arveja verde,3752.2,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Arveja verde,3734.3,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Arveja verde,3764.0,Ene-Dic,2025: Neutro
+Áncash,2026,Arveja verde,3790.0,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Avena forrajera,12407.8,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Avena forrajera,14502.8,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Avena forrajera,17439.6,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Avena forrajera,22015.4,Ene-Dic,2025: Neutro
+Apurímac,2026,Avena forrajera,21243.2,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Avena forrajera,15000.4,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Avena forrajera,18027.4,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Avena forrajera,14071.8,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Avena forrajera,12862.1,Ene-Dic,2025: Neutro
+Arequipa,2026,Avena forrajera,13313.9,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Avena forrajera,22935.4,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Avena forrajera,22289.3,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Avena forrajera,20681.3,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Avena forrajera,22209.6,Ene-Dic,2025: Neutro
+Ayacucho,2026,Avena forrajera,25769.4,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Avena forrajera,15420.8,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Avena forrajera,14812.9,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Avena forrajera,16180.6,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Avena forrajera,15389.0,Ene-Dic,2025: Neutro
+Cajamarca,2026,Avena forrajera,16946.7,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Avena forrajera,15875.9,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Avena forrajera,26437.2,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Avena forrajera,34004.3,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Avena forrajera,25096.0,Ene-Dic,2025: Neutro
+Cusco,2026,Avena forrajera,24171.7,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Avena forrajera,18181.7,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Avena forrajera,19284.2,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Avena forrajera,20091.0,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Avena forrajera,21564.1,Ene-Dic,2025: Neutro
+Huancavelica,2026,Avena forrajera,22840.6,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Avena forrajera,16190.3,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Avena forrajera,15524.5,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Avena forrajera,15435.5,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Avena forrajera,14517.2,Ene-Dic,2025: Neutro
+Huánuco,2026,Avena forrajera,15903.8,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Avena forrajera,19817.6,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Avena forrajera,21105.6,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Avena forrajera,22245.8,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Avena forrajera,22065.8,Ene-Dic,2025: Neutro
+Junín,2026,Avena forrajera,22825.7,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Avena forrajera,13280.7,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Avena forrajera,12789.2,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Avena forrajera,14305.2,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Avena forrajera,14432.5,Ene-Dic,2025: Neutro
+La Libertad,2026,Avena forrajera,14680.1,Ene-Set,2026: Actual (Ene-Set)
+Moquegua,2022,Avena forrajera,10717.6,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2023,Avena forrajera,7809.5,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Avena forrajera,18410.0,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Avena forrajera,11666.7,Ene-Dic,2025: Neutro
+Moquegua,2026,Avena forrajera,18450.0,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Avena forrajera,31591.7,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Avena forrajera,17104.4,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Avena forrajera,40637.7,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Avena forrajera,33755.0,Ene-Dic,2025: Neutro
+Nacional,2026,Avena forrajera,30963.7,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Avena forrajera,15131.9,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Avena forrajera,15161.2,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Avena forrajera,15470.7,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Avena forrajera,16766.4,Ene-Dic,2025: Neutro
+Pasco,2026,Avena forrajera,16103.9,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Avena forrajera,37655.2,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Avena forrajera,14773.4,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Avena forrajera,47042.2,Ene-Dic,2024: Transición a Neutro
+Puno,2025,Avena forrajera,39073.5,Ene-Dic,2025: Neutro
+Puno,2026,Avena forrajera,34599.1,Ene-Set,2026: Actual (Ene-Set)
+Tacna,2022,Avena forrajera,6000.0,Ene-Dic,2022: Neutro / La Niña
+Tacna,2024,Avena forrajera,7000.0,Ene-Dic,2024: Transición a Neutro
+Tacna,2025,Avena forrajera,7500.0,Ene-Dic,2025: Neutro
+Amazonas,2022,Camote,7086.6,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Camote,7448.6,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Camote,7291.5,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Camote,8027.7,Ene-Dic,2025: Neutro
+Amazonas,2026,Camote,8380.5,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Camote,8364.5,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Camote,9611.6,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Camote,9826.2,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Camote,8909.7,Ene-Dic,2025: Neutro
+Apurímac,2026,Camote,9271.5,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Camote,14201.6,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Camote,13134.8,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Camote,13414.9,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Camote,14445.1,Ene-Dic,2025: Neutro
+Arequipa,2026,Camote,13807.6,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Camote,23769.2,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Camote,25285.7,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Camote,19000.0,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Camote,19904.8,Ene-Dic,2025: Neutro
+Ayacucho,2026,Camote,16461.5,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Camote,5076.6,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Camote,5060.3,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Camote,4775.9,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Camote,4674.8,Ene-Dic,2025: Neutro
+Cajamarca,2026,Camote,4917.9,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Camote,7232.4,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Camote,7799.0,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Camote,7784.7,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Camote,2031.2,Ene-Dic,2025: Neutro
+Cusco,2026,Camote,8034.1,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Camote,7890.0,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Camote,9027.3,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Camote,6807.9,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Camote,6988.1,Ene-Dic,2025: Neutro
+Huancavelica,2026,Camote,7593.3,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Camote,13883.8,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Camote,13822.2,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Camote,14022.3,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Camote,13814.0,Ene-Dic,2025: Neutro
+Huánuco,2026,Camote,13973.8,Ene-Set,2026: Actual (Ene-Set)
+Ica,2022,Camote,24800.0,Ene-Dic,2022: Neutro / La Niña
+Ica,2023,Camote,24274.1,Ene-Dic,2023: El Niño Fuerte
+Ica,2024,Camote,24281.0,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Camote,23385.2,Ene-Dic,2025: Neutro
+Ica,2026,Camote,22798.1,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Camote,14705.7,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Camote,16641.1,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Camote,16366.9,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Camote,16380.2,Ene-Dic,2025: Neutro
+La Libertad,2026,Camote,16729.2,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Camote,11686.9,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Camote,10908.3,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Camote,10708.4,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Camote,11896.5,Ene-Dic,2025: Neutro
+Lambayeque,2026,Camote,12921.5,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Camote,22586.3,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Camote,22597.0,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Camote,22472.4,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Camote,22570.3,Ene-Dic,2025: Neutro
+Lima,2026,Camote,22577.7,Ene-Set,2026: Actual (Ene-Set)
+Lima Metropolitana,2022,Camote,21586.8,Ene-Dic,2022: Neutro / La Niña
+Lima Metropolitana,2023,Camote,23296.6,Ene-Dic,2023: El Niño Fuerte
+Lima Metropolitana,2024,Camote,22931.3,Ene-Dic,2024: Transición a Neutro
+Lima Metropolitana,2025,Camote,22846.7,Ene-Dic,2025: Neutro
+Lima Metropolitana,2026,Camote,22621.0,Ene-Set,2026: Actual (Ene-Set)
+Madre de Dios,2022,Camote,7997.8,Ene-Dic,2022: Neutro / La Niña
+Madre de Dios,2023,Camote,8854.2,Ene-Dic,2023: El Niño Fuerte
+Madre de Dios,2024,Camote,9156.5,Ene-Dic,2024: Transición a Neutro
+Madre de Dios,2025,Camote,8582.3,Ene-Dic,2025: Neutro
+Madre de Dios,2026,Camote,8754.4,Ene-Set,2026: Actual (Ene-Set)
+Moquegua,2022,Camote,8200.0,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2024,Camote,10250.0,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Camote,11226.7,Ene-Dic,2025: Neutro
+Moquegua,2026,Camote,14104.7,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Camote,18032.4,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Camote,18277.2,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Camote,17981.8,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Camote,18269.8,Ene-Dic,2025: Neutro
+Nacional,2026,Camote,17933.7,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Camote,12711.6,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Camote,10594.4,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Camote,9524.7,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Camote,10221.6,Ene-Dic,2025: Neutro
+Piura,2026,Camote,8629.5,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Camote,9341.4,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Camote,9394.4,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Camote,9936.9,Ene-Dic,2024: Transición a Neutro
+Puno,2025,Camote,9630.7,Ene-Dic,2025: Neutro
+Puno,2026,Camote,9762.7,Ene-Set,2026: Actual (Ene-Set)
+Tacna,2022,Camote,20501.4,Ene-Dic,2022: Neutro / La Niña
+Tacna,2023,Camote,21626.2,Ene-Dic,2023: El Niño Fuerte
+Tacna,2024,Camote,21943.5,Ene-Dic,2024: Transición a Neutro
+Tacna,2025,Camote,21726.3,Ene-Dic,2025: Neutro
+Tacna,2026,Camote,21970.7,Ene-Set,2026: Actual (Ene-Set)
+Tumbes,2022,Camote,21338.5,Ene-Dic,2022: Neutro / La Niña
+Tumbes,2023,Camote,18000.0,Ene-Dic,2023: El Niño Fuerte
+Ucayali,2022,Camote,5826.0,Ene-Dic,2022: Neutro / La Niña
+Ucayali,2023,Camote,5915.1,Ene-Dic,2023: El Niño Fuerte
+Ucayali,2024,Camote,5603.0,Ene-Dic,2024: Transición a Neutro
+Ucayali,2025,Camote,6419.3,Ene-Dic,2025: Neutro
+Ucayali,2026,Camote,7574.8,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Camote,20792.9,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Camote,20748.4,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Camote,20545.5,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Camote,20947.7,Ene-Dic,2025: Neutro
+Áncash,2026,Camote,20392.5,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Caña para azúcar,106307.5,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Caña para azúcar,104654.3,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Caña para azúcar,72015.9,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Caña para azúcar,76171.2,Ene-Dic,2025: Neutro
+Arequipa,2026,Caña para azúcar,79097.4,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Caña para azúcar,127366.6,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Caña para azúcar,121396.4,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Caña para azúcar,122070.7,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Caña para azúcar,141745.7,Ene-Dic,2025: Neutro
+La Libertad,2026,Caña para azúcar,135559.0,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Caña para azúcar,100230.2,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Caña para azúcar,107335.8,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Caña para azúcar,96794.9,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Caña para azúcar,124593.8,Ene-Dic,2025: Neutro
+Lambayeque,2026,Caña para azúcar,122364.3,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Caña para azúcar,134384.4,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Caña para azúcar,133349.9,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Caña para azúcar,147417.1,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Caña para azúcar,63824.3,Ene-Dic,2025: Neutro
+Lima,2026,Caña para azúcar,140422.9,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Caña para azúcar,120744.1,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Caña para azúcar,121503.1,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Caña para azúcar,119435.0,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Caña para azúcar,118089.9,Ene-Dic,2025: Neutro
+Nacional,2026,Caña para azúcar,134133.8,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Caña para azúcar,137469.3,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Caña para azúcar,152805.7,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Caña para azúcar,128358.4,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Caña para azúcar,149785.6,Ene-Dic,2025: Neutro
+Piura,2026,Caña para azúcar,150654.4,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Caña para azúcar,123406.6,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Caña para azúcar,120299.9,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Caña para azúcar,130286.8,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Caña para azúcar,154704.4,Ene-Dic,2025: Neutro
+Áncash,2026,Caña para azúcar,134219.2,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Cebada forrajera,11294.0,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Cebada forrajera,13809.3,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Cebada forrajera,14071.3,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Cebada forrajera,11172.9,Ene-Dic,2025: Neutro
+Apurímac,2026,Cebada forrajera,12220.7,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Cebada forrajera,13921.1,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Cebada forrajera,14150.8,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Cebada forrajera,13282.4,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Cebada forrajera,13886.0,Ene-Dic,2025: Neutro
+Arequipa,2026,Cebada forrajera,13182.9,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Cebada forrajera,11750.0,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Cebada forrajera,12812.5,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Cebada forrajera,15076.9,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Cebada forrajera,15185.2,Ene-Dic,2025: Neutro
+Ayacucho,2026,Cebada forrajera,17062.5,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Cebada forrajera,18654.2,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Cebada forrajera,19484.0,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Cebada forrajera,19897.7,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Cebada forrajera,17338.7,Ene-Dic,2025: Neutro
+Cusco,2026,Cebada forrajera,22618.2,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Cebada forrajera,11904.8,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Cebada forrajera,12150.0,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Cebada forrajera,12142.9,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Cebada forrajera,14500.0,Ene-Dic,2025: Neutro
+Huancavelica,2026,Cebada forrajera,14340.0,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Cebada forrajera,20137.2,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Cebada forrajera,22273.9,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Cebada forrajera,22634.8,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Cebada forrajera,22651.9,Ene-Dic,2025: Neutro
+Junín,2026,Cebada forrajera,23091.7,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Cebada forrajera,12577.8,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Cebada forrajera,11066.7,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Cebada forrajera,15000.0,Ene-Dic,2024: Transición a Neutro
+Nacional,2022,Cebada forrajera,23979.6,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Cebada forrajera,12860.9,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Cebada forrajera,27663.9,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Cebada forrajera,25633.2,Ene-Dic,2025: Neutro
+Nacional,2026,Cebada forrajera,23650.7,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Cebada forrajera,9812.5,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Cebada forrajera,9636.4,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Cebada forrajera,10000.0,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Cebada forrajera,10000.0,Ene-Dic,2025: Neutro
+Pasco,2026,Cebada forrajera,10000.0,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Cebada forrajera,26038.2,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Cebada forrajera,11767.6,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Cebada forrajera,30279.8,Ene-Dic,2024: Transición a Neutro
+Puno,2025,Cebada forrajera,27937.3,Ene-Dic,2025: Neutro
+Puno,2026,Cebada forrajera,25624.9,Ene-Set,2026: Actual (Ene-Set)
+Amazonas,2022,Cebada grano,944.5,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Cebada grano,957.7,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Cebada grano,948.5,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Cebada grano,921.6,Ene-Dic,2025: Neutro
+Amazonas,2026,Cebada grano,1035.6,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Cebada grano,2504.7,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Cebada grano,2361.1,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Cebada grano,2391.3,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Cebada grano,2390.0,Ene-Dic,2025: Neutro
+Apurímac,2026,Cebada grano,2472.0,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Cebada grano,2746.2,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Cebada grano,2607.8,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Cebada grano,2583.4,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Cebada grano,2933.5,Ene-Dic,2025: Neutro
+Arequipa,2026,Cebada grano,3055.2,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Cebada grano,1472.8,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Cebada grano,1870.7,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Cebada grano,2053.3,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Cebada grano,2269.6,Ene-Dic,2025: Neutro
+Ayacucho,2026,Cebada grano,2445.3,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Cebada grano,932.3,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Cebada grano,927.2,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Cebada grano,900.5,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Cebada grano,931.7,Ene-Dic,2025: Neutro
+Cajamarca,2026,Cebada grano,883.8,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Cebada grano,2220.3,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Cebada grano,2291.1,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Cebada grano,2265.9,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Cebada grano,2545.4,Ene-Dic,2025: Neutro
+Cusco,2026,Cebada grano,2705.9,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Cebada grano,1670.2,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Cebada grano,1817.5,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Cebada grano,1831.7,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Cebada grano,1848.2,Ene-Dic,2025: Neutro
+Huancavelica,2026,Cebada grano,1888.3,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Cebada grano,1761.4,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Cebada grano,1819.5,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Cebada grano,1750.3,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Cebada grano,1739.7,Ene-Dic,2025: Neutro
+Huánuco,2026,Cebada grano,1644.3,Ene-Set,2026: Actual (Ene-Set)
+Ica,2022,Cebada grano,2575.5,Ene-Dic,2022: Neutro / La Niña
+Ica,2023,Cebada grano,2570.4,Ene-Dic,2023: El Niño Fuerte
+Ica,2024,Cebada grano,2411.5,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Cebada grano,2147.1,Ene-Dic,2025: Neutro
+Ica,2026,Cebada grano,2177.8,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Cebada grano,2246.8,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Cebada grano,2196.4,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Cebada grano,2558.1,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Cebada grano,2598.6,Ene-Dic,2025: Neutro
+Junín,2026,Cebada grano,2568.0,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Cebada grano,2337.4,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Cebada grano,2580.6,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Cebada grano,2564.4,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Cebada grano,2527.0,Ene-Dic,2025: Neutro
+La Libertad,2026,Cebada grano,2501.0,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Cebada grano,800.0,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Cebada grano,1522.2,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Cebada grano,795.6,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Cebada grano,900.0,Ene-Dic,2025: Neutro
+Lambayeque,2026,Cebada grano,875.0,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Cebada grano,2301.3,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Cebada grano,2324.9,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Cebada grano,2123.5,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Cebada grano,2170.2,Ene-Dic,2025: Neutro
+Lima,2026,Cebada grano,1884.1,Ene-Set,2026: Actual (Ene-Set)
+Lima Metropolitana,2022,Cebada grano,5180.0,Ene-Dic,2022: Neutro / La Niña
+Lima Metropolitana,2023,Cebada grano,5160.0,Ene-Dic,2023: El Niño Fuerte
+Lima Metropolitana,2024,Cebada grano,5087.5,Ene-Dic,2024: Transición a Neutro
+Lima Metropolitana,2025,Cebada grano,5195.0,Ene-Dic,2025: Neutro
+Moquegua,2022,Cebada grano,1175.7,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2023,Cebada grano,1323.1,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Cebada grano,1159.5,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Cebada grano,1287.0,Ene-Dic,2025: Neutro
+Moquegua,2026,Cebada grano,1593.1,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Cebada grano,1780.6,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Cebada grano,1880.7,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Cebada grano,2013.2,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Cebada grano,2064.2,Ene-Dic,2025: Neutro
+Nacional,2026,Cebada grano,2109.1,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Cebada grano,1748.5,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Cebada grano,1839.4,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Cebada grano,2087.4,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Cebada grano,1930.9,Ene-Dic,2025: Neutro
+Pasco,2026,Cebada grano,1890.8,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Cebada grano,883.4,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Cebada grano,1014.7,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Cebada grano,1082.0,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Cebada grano,1312.2,Ene-Dic,2025: Neutro
+Piura,2026,Cebada grano,1304.7,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Cebada grano,1223.6,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Cebada grano,748.8,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Cebada grano,1720.9,Ene-Dic,2024: Transición a Neutro
+Puno,2025,Cebada grano,1686.2,Ene-Dic,2025: Neutro
+Puno,2026,Cebada grano,1730.3,Ene-Set,2026: Actual (Ene-Set)
+Tacna,2023,Cebada grano,2500.0,Ene-Dic,2023: El Niño Fuerte
+Tacna,2025,Cebada grano,2500.0,Ene-Dic,2025: Neutro
+Tacna,2026,Cebada grano,2000.0,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Cebada grano,1018.4,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Cebada grano,1049.4,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Cebada grano,1044.8,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Cebada grano,1051.9,Ene-Dic,2025: Neutro
+Áncash,2026,Cebada grano,1042.3,Ene-Set,2026: Actual (Ene-Set)
+Amazonas,2022,Cebolla,7000.0,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Cebolla,6833.3,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Cebolla,7000.0,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Cebolla,7000.0,Ene-Dic,2025: Neutro
+Amazonas,2026,Cebolla,7000.0,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Cebolla,8464.3,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Cebolla,9127.9,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Cebolla,9456.1,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Cebolla,9054.4,Ene-Dic,2025: Neutro
+Apurímac,2026,Cebolla,10484.0,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Cebolla,41674.9,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Cebolla,39975.3,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Cebolla,42053.3,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Cebolla,41510.6,Ene-Dic,2025: Neutro
+Arequipa,2026,Cebolla,39652.5,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Cebolla,9164.1,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Cebolla,10162.9,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Cebolla,9300.5,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Cebolla,12272.3,Ene-Dic,2025: Neutro
+Ayacucho,2026,Cebolla,12697.1,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Cebolla,11650.7,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Cebolla,10746.6,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Cebolla,11049.4,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Cebolla,10344.7,Ene-Dic,2025: Neutro
+Cajamarca,2026,Cebolla,9850.7,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Cebolla,13796.3,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Cebolla,13709.5,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Cebolla,14464.4,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Cebolla,17075.7,Ene-Dic,2025: Neutro
+Cusco,2026,Cebolla,16449.3,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Cebolla,6332.1,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Cebolla,7591.1,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Cebolla,9262.3,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Cebolla,9943.2,Ene-Dic,2025: Neutro
+Huancavelica,2026,Cebolla,11625.0,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Cebolla,14180.9,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Cebolla,15158.5,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Cebolla,14028.8,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Cebolla,14098.2,Ene-Dic,2025: Neutro
+Huánuco,2026,Cebolla,15306.5,Ene-Set,2026: Actual (Ene-Set)
+Ica,2022,Cebolla,66163.4,Ene-Dic,2022: Neutro / La Niña
+Ica,2023,Cebolla,65931.3,Ene-Dic,2023: El Niño Fuerte
+Ica,2024,Cebolla,64682.4,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Cebolla,67279.0,Ene-Dic,2025: Neutro
+Ica,2026,Cebolla,64340.0,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Cebolla,20280.9,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Cebolla,20261.1,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Cebolla,19810.0,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Cebolla,20079.2,Ene-Dic,2025: Neutro
+Junín,2026,Cebolla,20405.9,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Cebolla,42344.9,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Cebolla,39194.5,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Cebolla,42622.7,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Cebolla,44035.6,Ene-Dic,2025: Neutro
+La Libertad,2026,Cebolla,44310.3,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Cebolla,48971.2,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Cebolla,37587.3,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Cebolla,38151.3,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Cebolla,39663.9,Ene-Dic,2025: Neutro
+Lambayeque,2026,Cebolla,29197.8,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Cebolla,25513.6,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Cebolla,26400.3,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Cebolla,25263.4,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Cebolla,24838.7,Ene-Dic,2025: Neutro
+Lima,2026,Cebolla,26671.9,Ene-Set,2026: Actual (Ene-Set)
+Lima Metropolitana,2022,Cebolla,23343.9,Ene-Dic,2022: Neutro / La Niña
+Lima Metropolitana,2023,Cebolla,23661.4,Ene-Dic,2023: El Niño Fuerte
+Lima Metropolitana,2024,Cebolla,23693.0,Ene-Dic,2024: Transición a Neutro
+Lima Metropolitana,2025,Cebolla,22873.9,Ene-Dic,2025: Neutro
+Lima Metropolitana,2026,Cebolla,22532.1,Ene-Set,2026: Actual (Ene-Set)
+Moquegua,2022,Cebolla,32873.6,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2023,Cebolla,32871.6,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Cebolla,26655.2,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Cebolla,29166.6,Ene-Dic,2025: Neutro
+Moquegua,2026,Cebolla,30527.8,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Cebolla,38687.1,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Cebolla,37433.4,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Cebolla,38808.1,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Cebolla,39303.9,Ene-Dic,2025: Neutro
+Nacional,2026,Cebolla,37912.7,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Cebolla,16166.7,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Cebolla,15864.9,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Cebolla,23757.4,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Cebolla,21229.0,Ene-Dic,2025: Neutro
+Piura,2026,Cebolla,20500.9,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Cebolla,16945.5,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Cebolla,16284.5,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Cebolla,18150.3,Ene-Dic,2024: Transición a Neutro
+Puno,2025,Cebolla,18358.1,Ene-Dic,2025: Neutro
+Puno,2026,Cebolla,18443.7,Ene-Set,2026: Actual (Ene-Set)
+Tacna,2022,Cebolla,37125.0,Ene-Dic,2022: Neutro / La Niña
+Tacna,2023,Cebolla,37248.7,Ene-Dic,2023: El Niño Fuerte
+Tacna,2024,Cebolla,37935.6,Ene-Dic,2024: Transición a Neutro
+Tacna,2025,Cebolla,38126.6,Ene-Dic,2025: Neutro
+Tacna,2026,Cebolla,38699.8,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Cebolla,20777.8,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Cebolla,20857.1,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Cebolla,21053.8,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Cebolla,20842.1,Ene-Dic,2025: Neutro
+Áncash,2026,Cebolla,20866.3,Ene-Set,2026: Actual (Ene-Set)
+Amazonas,2022,Frijol grano seco,1111.8,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Frijol grano seco,1093.8,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Frijol grano seco,959.4,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Frijol grano seco,941.4,Ene-Dic,2025: Neutro
+Amazonas,2026,Frijol grano seco,1179.2,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Frijol grano seco,2515.8,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Frijol grano seco,2435.9,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Frijol grano seco,2662.6,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Frijol grano seco,2548.7,Ene-Dic,2025: Neutro
+Apurímac,2026,Frijol grano seco,2729.6,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Frijol grano seco,1724.2,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Frijol grano seco,1710.5,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Frijol grano seco,1698.8,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Frijol grano seco,1730.4,Ene-Dic,2025: Neutro
+Arequipa,2026,Frijol grano seco,2009.6,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Frijol grano seco,1567.2,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Frijol grano seco,1815.8,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Frijol grano seco,1912.0,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Frijol grano seco,2019.6,Ene-Dic,2025: Neutro
+Ayacucho,2026,Frijol grano seco,2196.3,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Frijol grano seco,899.6,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Frijol grano seco,911.0,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Frijol grano seco,1002.4,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Frijol grano seco,958.5,Ene-Dic,2025: Neutro
+Cajamarca,2026,Frijol grano seco,1043.6,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Frijol grano seco,1658.9,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Frijol grano seco,1626.1,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Frijol grano seco,1671.2,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Frijol grano seco,1031.4,Ene-Dic,2025: Neutro
+Cusco,2026,Frijol grano seco,1777.6,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Frijol grano seco,1912.7,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Frijol grano seco,2423.3,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Frijol grano seco,2745.5,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Frijol grano seco,2359.6,Ene-Dic,2025: Neutro
+Huancavelica,2026,Frijol grano seco,2648.6,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Frijol grano seco,1535.1,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Frijol grano seco,1770.8,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Frijol grano seco,1578.8,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Frijol grano seco,1740.0,Ene-Dic,2025: Neutro
+Huánuco,2026,Frijol grano seco,1112.1,Ene-Set,2026: Actual (Ene-Set)
+Ica,2022,Frijol grano seco,1787.5,Ene-Dic,2022: Neutro / La Niña
+Ica,2023,Frijol grano seco,1792.2,Ene-Dic,2023: El Niño Fuerte
+Ica,2024,Frijol grano seco,1813.4,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Frijol grano seco,1793.7,Ene-Dic,2025: Neutro
+Ica,2026,Frijol grano seco,1465.6,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Frijol grano seco,1046.7,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Frijol grano seco,1137.2,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Frijol grano seco,1379.2,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Frijol grano seco,1625.0,Ene-Dic,2025: Neutro
+Junín,2026,Frijol grano seco,1795.4,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Frijol grano seco,1485.8,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Frijol grano seco,1464.9,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Frijol grano seco,1520.0,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Frijol grano seco,1566.3,Ene-Dic,2025: Neutro
+La Libertad,2026,Frijol grano seco,1837.6,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Frijol grano seco,1123.9,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Frijol grano seco,1417.5,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Frijol grano seco,1140.5,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Frijol grano seco,1596.2,Ene-Dic,2025: Neutro
+Lambayeque,2026,Frijol grano seco,1320.4,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Frijol grano seco,2574.1,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Frijol grano seco,2311.9,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Frijol grano seco,2186.0,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Frijol grano seco,2395.2,Ene-Dic,2025: Neutro
+Lima,2026,Frijol grano seco,1854.2,Ene-Set,2026: Actual (Ene-Set)
+Lima Metropolitana,2022,Frijol grano seco,3590.7,Ene-Dic,2022: Neutro / La Niña
+Lima Metropolitana,2023,Frijol grano seco,3701.4,Ene-Dic,2023: El Niño Fuerte
+Lima Metropolitana,2024,Frijol grano seco,3673.5,Ene-Dic,2024: Transición a Neutro
+Lima Metropolitana,2025,Frijol grano seco,3264.5,Ene-Dic,2025: Neutro
+Loreto,2022,Frijol grano seco,1041.3,Ene-Dic,2022: Neutro / La Niña
+Loreto,2023,Frijol grano seco,1040.7,Ene-Dic,2023: El Niño Fuerte
+Loreto,2024,Frijol grano seco,1040.0,Ene-Dic,2024: Transición a Neutro
+Loreto,2025,Frijol grano seco,1038.8,Ene-Dic,2025: Neutro
+Loreto,2026,Frijol grano seco,1044.9,Ene-Set,2026: Actual (Ene-Set)
+Madre de Dios,2022,Frijol grano seco,842.9,Ene-Dic,2022: Neutro / La Niña
+Madre de Dios,2023,Frijol grano seco,813.7,Ene-Dic,2023: El Niño Fuerte
+Madre de Dios,2024,Frijol grano seco,852.2,Ene-Dic,2024: Transición a Neutro
+Madre de Dios,2025,Frijol grano seco,824.8,Ene-Dic,2025: Neutro
+Madre de Dios,2026,Frijol grano seco,892.5,Ene-Set,2026: Actual (Ene-Set)
+Moquegua,2022,Frijol grano seco,3991.9,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2023,Frijol grano seco,2300.0,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Frijol grano seco,1425.0,Ene-Dic,2024: Transición a Neutro
+Nacional,2022,Frijol grano seco,1284.0,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Frijol grano seco,1343.7,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Frijol grano seco,1427.0,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Frijol grano seco,1447.4,Ene-Dic,2025: Neutro
+Nacional,2026,Frijol grano seco,1501.4,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Frijol grano seco,1520.9,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Frijol grano seco,1543.0,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Frijol grano seco,1412.5,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Frijol grano seco,1585.6,Ene-Dic,2025: Neutro
+Pasco,2026,Frijol grano seco,1368.7,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Frijol grano seco,680.6,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Frijol grano seco,662.0,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Frijol grano seco,761.9,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Frijol grano seco,827.7,Ene-Dic,2025: Neutro
+Piura,2026,Frijol grano seco,832.6,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Frijol grano seco,1220.7,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Frijol grano seco,1245.3,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Frijol grano seco,1447.2,Ene-Dic,2024: Transición a Neutro
+Puno,2025,Frijol grano seco,1339.8,Ene-Dic,2025: Neutro
+Puno,2026,Frijol grano seco,1408.3,Ene-Set,2026: Actual (Ene-Set)
+San Martín,2022,Frijol grano seco,970.3,Ene-Dic,2022: Neutro / La Niña
+San Martín,2023,Frijol grano seco,971.8,Ene-Dic,2023: El Niño Fuerte
+San Martín,2024,Frijol grano seco,975.5,Ene-Dic,2024: Transición a Neutro
+San Martín,2025,Frijol grano seco,984.8,Ene-Dic,2025: Neutro
+San Martín,2026,Frijol grano seco,1017.7,Ene-Set,2026: Actual (Ene-Set)
+Tumbes,2025,Frijol grano seco,1788.2,Ene-Dic,2025: Neutro
+Tumbes,2026,Frijol grano seco,800.0,Ene-Set,2026: Actual (Ene-Set)
+Ucayali,2022,Frijol grano seco,1729.0,Ene-Dic,2022: Neutro / La Niña
+Ucayali,2023,Frijol grano seco,1584.5,Ene-Dic,2023: El Niño Fuerte
+Ucayali,2024,Frijol grano seco,1587.1,Ene-Dic,2024: Transición a Neutro
+Ucayali,2025,Frijol grano seco,1574.6,Ene-Dic,2025: Neutro
+Ucayali,2026,Frijol grano seco,1578.5,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Frijol grano seco,1438.2,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Frijol grano seco,1466.1,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Frijol grano seco,1498.2,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Frijol grano seco,1476.7,Ene-Dic,2025: Neutro
+Áncash,2026,Frijol grano seco,1513.3,Ene-Set,2026: Actual (Ene-Set)
+Amazonas,2022,Haba grano seco,844.0,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Haba grano seco,822.4,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Haba grano seco,794.5,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Haba grano seco,946.3,Ene-Dic,2025: Neutro
+Amazonas,2026,Haba grano seco,846.6,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Haba grano seco,2360.5,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Haba grano seco,2465.0,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Haba grano seco,2721.0,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Haba grano seco,2709.9,Ene-Dic,2025: Neutro
+Apurímac,2026,Haba grano seco,2782.7,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Haba grano seco,2175.1,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Haba grano seco,2183.6,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Haba grano seco,2116.8,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Haba grano seco,2247.3,Ene-Dic,2025: Neutro
+Arequipa,2026,Haba grano seco,2395.0,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Haba grano seco,1462.5,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Haba grano seco,1750.8,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Haba grano seco,2017.9,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Haba grano seco,2228.5,Ene-Dic,2025: Neutro
+Ayacucho,2026,Haba grano seco,2312.7,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Haba grano seco,997.2,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Haba grano seco,998.6,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Haba grano seco,1048.9,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Haba grano seco,1031.0,Ene-Dic,2025: Neutro
+Cajamarca,2026,Haba grano seco,1065.3,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Haba grano seco,2274.0,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Haba grano seco,2052.1,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Haba grano seco,2238.6,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Haba grano seco,2291.6,Ene-Dic,2025: Neutro
+Cusco,2026,Haba grano seco,2534.8,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Haba grano seco,1573.9,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Haba grano seco,1659.7,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Haba grano seco,1921.2,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Haba grano seco,2010.2,Ene-Dic,2025: Neutro
+Huancavelica,2026,Haba grano seco,2101.5,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Haba grano seco,1307.6,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Haba grano seco,1356.3,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Haba grano seco,1326.8,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Haba grano seco,1403.1,Ene-Dic,2025: Neutro
+Huánuco,2026,Haba grano seco,1416.1,Ene-Set,2026: Actual (Ene-Set)
+Ica,2025,Haba grano seco,2142.9,Ene-Dic,2025: Neutro
+Ica,2026,Haba grano seco,2287.1,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Haba grano seco,2259.8,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Haba grano seco,2297.0,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Haba grano seco,2512.2,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Haba grano seco,2501.2,Ene-Dic,2025: Neutro
+Junín,2026,Haba grano seco,2527.3,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Haba grano seco,1328.2,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Haba grano seco,1360.0,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Haba grano seco,1412.2,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Haba grano seco,1438.3,Ene-Dic,2025: Neutro
+La Libertad,2026,Haba grano seco,1523.6,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Haba grano seco,807.7,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Haba grano seco,1527.8,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Haba grano seco,1020.0,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Haba grano seco,910.6,Ene-Dic,2025: Neutro
+Lambayeque,2026,Haba grano seco,955.6,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Haba grano seco,1889.6,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Haba grano seco,2086.9,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Haba grano seco,2328.9,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Haba grano seco,3208.8,Ene-Dic,2025: Neutro
+Lima,2026,Haba grano seco,2761.9,Ene-Set,2026: Actual (Ene-Set)
+Moquegua,2022,Haba grano seco,1263.5,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2023,Haba grano seco,1377.8,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Haba grano seco,1568.3,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Haba grano seco,1804.7,Ene-Dic,2025: Neutro
+Moquegua,2026,Haba grano seco,1857.9,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Haba grano seco,1630.9,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Haba grano seco,1614.2,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Haba grano seco,1922.2,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Haba grano seco,1949.1,Ene-Dic,2025: Neutro
+Nacional,2026,Haba grano seco,2062.5,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Haba grano seco,1533.7,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Haba grano seco,2394.5,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Haba grano seco,2161.0,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Haba grano seco,1857.7,Ene-Dic,2025: Neutro
+Pasco,2026,Haba grano seco,1929.2,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Haba grano seco,729.9,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Haba grano seco,744.5,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Haba grano seco,763.2,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Haba grano seco,958.1,Ene-Dic,2025: Neutro
+Piura,2026,Haba grano seco,919.7,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Haba grano seco,1285.2,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Haba grano seco,938.6,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Haba grano seco,1953.0,Ene-Dic,2024: Transición a Neutro
+Puno,2025,Haba grano seco,1846.2,Ene-Dic,2025: Neutro
+Puno,2026,Haba grano seco,2140.5,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Haba grano seco,1032.3,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Haba grano seco,1057.5,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Haba grano seco,1056.0,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Haba grano seco,1057.7,Ene-Dic,2025: Neutro
+Áncash,2026,Haba grano seco,1047.2,Ene-Set,2026: Actual (Ene-Set)
+Amazonas,2022,Maíz a. duro,2518.4,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Maíz a. duro,2550.1,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Maíz a. duro,2575.2,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Maíz a. duro,2470.1,Ene-Dic,2025: Neutro
+Amazonas,2026,Maíz a. duro,2506.7,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Maíz a. duro,4605.3,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Maíz a. duro,3184.2,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Maíz a. duro,3463.6,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Maíz a. duro,3086.5,Ene-Dic,2025: Neutro
+Apurímac,2026,Maíz a. duro,2785.7,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Maíz a. duro,8078.2,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Maíz a. duro,8961.9,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Maíz a. duro,9645.8,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Maíz a. duro,8792.0,Ene-Dic,2025: Neutro
+Arequipa,2026,Maíz a. duro,8206.8,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Maíz a. duro,2416.4,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Maíz a. duro,2470.9,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Maíz a. duro,2504.1,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Maíz a. duro,2309.2,Ene-Dic,2025: Neutro
+Ayacucho,2026,Maíz a. duro,2740.8,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Maíz a. duro,3718.2,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Maíz a. duro,3803.9,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Maíz a. duro,3904.9,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Maíz a. duro,3658.5,Ene-Dic,2025: Neutro
+Cajamarca,2026,Maíz a. duro,3744.3,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Maíz a. duro,1646.0,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Maíz a. duro,1780.1,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Maíz a. duro,1784.2,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Maíz a. duro,853.5,Ene-Dic,2025: Neutro
+Cusco,2026,Maíz a. duro,1719.2,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Maíz a. duro,1616.8,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Maíz a. duro,1844.9,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Maíz a. duro,2895.8,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Maíz a. duro,3040.4,Ene-Dic,2025: Neutro
+Huancavelica,2026,Maíz a. duro,3430.9,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Maíz a. duro,3948.2,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Maíz a. duro,3945.9,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Maíz a. duro,4265.5,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Maíz a. duro,5259.0,Ene-Dic,2025: Neutro
+Huánuco,2026,Maíz a. duro,5491.6,Ene-Set,2026: Actual (Ene-Set)
+Ica,2022,Maíz a. duro,9113.7,Ene-Dic,2022: Neutro / La Niña
+Ica,2023,Maíz a. duro,9075.8,Ene-Dic,2023: El Niño Fuerte
+Ica,2024,Maíz a. duro,9124.1,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Maíz a. duro,9653.4,Ene-Dic,2025: Neutro
+Ica,2026,Maíz a. duro,8859.5,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Maíz a. duro,4033.7,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Maíz a. duro,3516.6,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Maíz a. duro,3554.3,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Maíz a. duro,3750.4,Ene-Dic,2025: Neutro
+Junín,2026,Maíz a. duro,3884.9,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Maíz a. duro,8759.3,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Maíz a. duro,7714.5,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Maíz a. duro,8762.6,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Maíz a. duro,8736.8,Ene-Dic,2025: Neutro
+La Libertad,2026,Maíz a. duro,7760.3,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Maíz a. duro,6716.7,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Maíz a. duro,7065.8,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Maíz a. duro,6739.7,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Maíz a. duro,7637.1,Ene-Dic,2025: Neutro
+Lambayeque,2026,Maíz a. duro,7717.9,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Maíz a. duro,10001.1,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Maíz a. duro,9989.1,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Maíz a. duro,10164.5,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Maíz a. duro,9659.8,Ene-Dic,2025: Neutro
+Lima,2026,Maíz a. duro,9713.3,Ene-Set,2026: Actual (Ene-Set)
+Lima Metropolitana,2022,Maíz a. duro,8258.9,Ene-Dic,2022: Neutro / La Niña
+Lima Metropolitana,2023,Maíz a. duro,8577.7,Ene-Dic,2023: El Niño Fuerte
+Lima Metropolitana,2024,Maíz a. duro,8510.2,Ene-Dic,2024: Transición a Neutro
+Lima Metropolitana,2025,Maíz a. duro,8506.0,Ene-Dic,2025: Neutro
+Lima Metropolitana,2026,Maíz a. duro,8466.4,Ene-Set,2026: Actual (Ene-Set)
+Loreto,2022,Maíz a. duro,2909.3,Ene-Dic,2022: Neutro / La Niña
+Loreto,2023,Maíz a. duro,2910.2,Ene-Dic,2023: El Niño Fuerte
+Loreto,2024,Maíz a. duro,2909.5,Ene-Dic,2024: Transición a Neutro
+Loreto,2025,Maíz a. duro,2895.3,Ene-Dic,2025: Neutro
+Loreto,2026,Maíz a. duro,2957.9,Ene-Set,2026: Actual (Ene-Set)
+Madre de Dios,2022,Maíz a. duro,4148.1,Ene-Dic,2022: Neutro / La Niña
+Madre de Dios,2023,Maíz a. duro,4935.8,Ene-Dic,2023: El Niño Fuerte
+Madre de Dios,2024,Maíz a. duro,4974.0,Ene-Dic,2024: Transición a Neutro
+Madre de Dios,2025,Maíz a. duro,4869.6,Ene-Dic,2025: Neutro
+Madre de Dios,2026,Maíz a. duro,4975.5,Ene-Set,2026: Actual (Ene-Set)
+Moquegua,2022,Maíz a. duro,3105.5,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2023,Maíz a. duro,2972.4,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Maíz a. duro,3985.4,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Maíz a. duro,5394.7,Ene-Dic,2025: Neutro
+Moquegua,2026,Maíz a. duro,5127.6,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Maíz a. duro,4788.3,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Maíz a. duro,4889.7,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Maíz a. duro,4869.3,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Maíz a. duro,5120.9,Ene-Dic,2025: Neutro
+Nacional,2026,Maíz a. duro,5202.6,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Maíz a. duro,2057.9,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Maíz a. duro,2132.7,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Maíz a. duro,2311.1,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Maíz a. duro,2383.6,Ene-Dic,2025: Neutro
+Pasco,2026,Maíz a. duro,2442.5,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Maíz a. duro,4405.4,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Maíz a. duro,4022.5,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Maíz a. duro,3483.5,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Maíz a. duro,3575.3,Ene-Dic,2025: Neutro
+Piura,2026,Maíz a. duro,3042.1,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Maíz a. duro,1680.0,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Maíz a. duro,1682.9,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Maíz a. duro,1851.2,Ene-Dic,2024: Transición a Neutro
+Puno,2025,Maíz a. duro,1726.1,Ene-Dic,2025: Neutro
+Puno,2026,Maíz a. duro,1841.6,Ene-Set,2026: Actual (Ene-Set)
+San Martín,2022,Maíz a. duro,3152.0,Ene-Dic,2022: Neutro / La Niña
+San Martín,2023,Maíz a. duro,3790.0,Ene-Dic,2023: El Niño Fuerte
+San Martín,2024,Maíz a. duro,3562.9,Ene-Dic,2024: Transición a Neutro
+San Martín,2025,Maíz a. duro,4160.8,Ene-Dic,2025: Neutro
+San Martín,2026,Maíz a. duro,4560.3,Ene-Set,2026: Actual (Ene-Set)
+Tumbes,2022,Maíz a. duro,3461.7,Ene-Dic,2022: Neutro / La Niña
+Tumbes,2023,Maíz a. duro,3294.4,Ene-Dic,2023: El Niño Fuerte
+Tumbes,2024,Maíz a. duro,4120.7,Ene-Dic,2024: Transición a Neutro
+Tumbes,2025,Maíz a. duro,3140.3,Ene-Dic,2025: Neutro
+Tumbes,2026,Maíz a. duro,2109.0,Ene-Set,2026: Actual (Ene-Set)
+Ucayali,2022,Maíz a. duro,3253.4,Ene-Dic,2022: Neutro / La Niña
+Ucayali,2023,Maíz a. duro,3769.2,Ene-Dic,2023: El Niño Fuerte
+Ucayali,2024,Maíz a. duro,3383.1,Ene-Dic,2024: Transición a Neutro
+Ucayali,2025,Maíz a. duro,3373.3,Ene-Dic,2025: Neutro
+Ucayali,2026,Maíz a. duro,3400.2,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Maíz a. duro,10320.6,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Maíz a. duro,10783.4,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Maíz a. duro,10764.3,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Maíz a. duro,10867.4,Ene-Dic,2025: Neutro
+Áncash,2026,Maíz a. duro,10942.7,Ene-Set,2026: Actual (Ene-Set)
+Amazonas,2022,Maíz amiláceo,941.5,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Maíz amiláceo,966.7,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Maíz amiláceo,992.9,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Maíz amiláceo,1040.4,Ene-Dic,2025: Neutro
+Amazonas,2026,Maíz amiláceo,1471.8,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Maíz amiláceo,2573.8,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Maíz amiláceo,2326.2,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Maíz amiláceo,2594.2,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Maíz amiláceo,2581.7,Ene-Dic,2025: Neutro
+Apurímac,2026,Maíz amiláceo,2620.2,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Maíz amiláceo,2913.4,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Maíz amiláceo,3246.7,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Maíz amiláceo,3200.1,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Maíz amiláceo,2749.5,Ene-Dic,2025: Neutro
+Arequipa,2026,Maíz amiláceo,2833.1,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Maíz amiláceo,1673.6,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Maíz amiláceo,1860.8,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Maíz amiláceo,2146.9,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Maíz amiláceo,2280.2,Ene-Dic,2025: Neutro
+Ayacucho,2026,Maíz amiláceo,2393.9,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Maíz amiláceo,1011.1,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Maíz amiláceo,995.2,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Maíz amiláceo,953.9,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Maíz amiláceo,993.7,Ene-Dic,2025: Neutro
+Cajamarca,2026,Maíz amiláceo,1294.5,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Maíz amiláceo,2957.5,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Maíz amiláceo,2365.1,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Maíz amiláceo,2642.1,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Maíz amiláceo,3035.9,Ene-Dic,2025: Neutro
+Cusco,2026,Maíz amiláceo,3587.5,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Maíz amiláceo,1948.7,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Maíz amiláceo,2212.7,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Maíz amiláceo,2612.4,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Maíz amiláceo,2622.2,Ene-Dic,2025: Neutro
+Huancavelica,2026,Maíz amiláceo,2655.9,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Maíz amiláceo,1327.3,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Maíz amiláceo,1346.1,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Maíz amiláceo,1274.8,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Maíz amiláceo,1350.4,Ene-Dic,2025: Neutro
+Huánuco,2026,Maíz amiláceo,1401.9,Ene-Set,2026: Actual (Ene-Set)
+Ica,2022,Maíz amiláceo,3654.6,Ene-Dic,2022: Neutro / La Niña
+Ica,2023,Maíz amiláceo,3278.5,Ene-Dic,2023: El Niño Fuerte
+Ica,2024,Maíz amiláceo,3125.1,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Maíz amiláceo,3232.2,Ene-Dic,2025: Neutro
+Ica,2026,Maíz amiláceo,3945.5,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Maíz amiláceo,2005.8,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Maíz amiláceo,2107.9,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Maíz amiláceo,3221.6,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Maíz amiláceo,3417.6,Ene-Dic,2025: Neutro
+Junín,2026,Maíz amiláceo,3711.2,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Maíz amiláceo,1800.4,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Maíz amiláceo,1739.0,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Maíz amiláceo,1749.4,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Maíz amiláceo,1762.9,Ene-Dic,2025: Neutro
+La Libertad,2026,Maíz amiláceo,1857.0,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Maíz amiláceo,2092.1,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Maíz amiláceo,2167.4,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Maíz amiláceo,2004.2,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Maíz amiláceo,2265.3,Ene-Dic,2025: Neutro
+Lambayeque,2026,Maíz amiláceo,2256.7,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Maíz amiláceo,2631.3,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Maíz amiláceo,3055.7,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Maíz amiláceo,2713.0,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Maíz amiláceo,2600.1,Ene-Dic,2025: Neutro
+Lima,2026,Maíz amiláceo,2335.2,Ene-Set,2026: Actual (Ene-Set)
+Lima Metropolitana,2022,Maíz amiláceo,3305.0,Ene-Dic,2022: Neutro / La Niña
+Lima Metropolitana,2023,Maíz amiláceo,3185.0,Ene-Dic,2023: El Niño Fuerte
+Lima Metropolitana,2025,Maíz amiláceo,3195.0,Ene-Dic,2025: Neutro
+Moquegua,2022,Maíz amiláceo,1288.7,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2023,Maíz amiláceo,1427.5,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Maíz amiláceo,2233.8,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Maíz amiláceo,1809.4,Ene-Dic,2025: Neutro
+Moquegua,2026,Maíz amiláceo,1951.1,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Maíz amiláceo,1786.7,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Maíz amiláceo,1706.2,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Maíz amiláceo,1931.3,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Maíz amiláceo,2026.0,Ene-Dic,2025: Neutro
+Nacional,2026,Maíz amiláceo,2195.2,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Maíz amiláceo,1525.9,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Maíz amiláceo,1654.2,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Maíz amiláceo,1984.8,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Maíz amiláceo,2066.4,Ene-Dic,2025: Neutro
+Pasco,2026,Maíz amiláceo,2774.3,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Maíz amiláceo,1020.0,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Maíz amiláceo,945.4,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Maíz amiláceo,1029.6,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Maíz amiláceo,1070.1,Ene-Dic,2025: Neutro
+Piura,2026,Maíz amiláceo,994.2,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Maíz amiláceo,1663.3,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Maíz amiláceo,1655.8,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Maíz amiláceo,1806.7,Ene-Dic,2024: Transición a Neutro
+Puno,2025,Maíz amiláceo,1728.1,Ene-Dic,2025: Neutro
+Puno,2026,Maíz amiláceo,1710.7,Ene-Set,2026: Actual (Ene-Set)
+Tacna,2022,Maíz amiláceo,2797.4,Ene-Dic,2022: Neutro / La Niña
+Tacna,2023,Maíz amiláceo,2870.6,Ene-Dic,2023: El Niño Fuerte
+Tacna,2024,Maíz amiláceo,3386.4,Ene-Dic,2024: Transición a Neutro
+Tacna,2025,Maíz amiláceo,3946.4,Ene-Dic,2025: Neutro
+Tacna,2026,Maíz amiláceo,3787.9,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Maíz amiláceo,1336.9,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Maíz amiláceo,1354.0,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Maíz amiláceo,1343.7,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Maíz amiláceo,1384.7,Ene-Dic,2025: Neutro
+Áncash,2026,Maíz amiláceo,1372.4,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Maíz chala,55315.1,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Maíz chala,55885.0,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Maíz chala,57820.9,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Maíz chala,52333.5,Ene-Dic,2025: Neutro
+Arequipa,2026,Maíz chala,50917.7,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Maíz chala,7382.4,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Maíz chala,7564.5,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Maíz chala,7720.3,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Maíz chala,7899.2,Ene-Dic,2025: Neutro
+Cajamarca,2026,Maíz chala,12877.6,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Maíz chala,21757.4,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Maíz chala,22373.3,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Maíz chala,22250.0,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Maíz chala,22301.4,Ene-Dic,2025: Neutro
+Huánuco,2026,Maíz chala,22760.2,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Maíz chala,51261.1,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Maíz chala,48808.8,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Maíz chala,50928.5,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Maíz chala,58771.5,Ene-Dic,2025: Neutro
+La Libertad,2026,Maíz chala,56864.4,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Maíz chala,31425.8,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Maíz chala,31234.4,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Maíz chala,30745.4,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Maíz chala,28674.2,Ene-Dic,2025: Neutro
+Lambayeque,2026,Maíz chala,27653.7,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Maíz chala,50896.7,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Maíz chala,51581.2,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Maíz chala,52102.7,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Maíz chala,52185.1,Ene-Dic,2025: Neutro
+Lima,2026,Maíz chala,53713.0,Ene-Set,2026: Actual (Ene-Set)
+Lima Metropolitana,2022,Maíz chala,30344.1,Ene-Dic,2022: Neutro / La Niña
+Lima Metropolitana,2023,Maíz chala,28889.1,Ene-Dic,2023: El Niño Fuerte
+Lima Metropolitana,2024,Maíz chala,28671.9,Ene-Dic,2024: Transición a Neutro
+Lima Metropolitana,2025,Maíz chala,27803.2,Ene-Dic,2025: Neutro
+Lima Metropolitana,2026,Maíz chala,29137.7,Ene-Set,2026: Actual (Ene-Set)
+Moquegua,2022,Maíz chala,67658.3,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2023,Maíz chala,64970.2,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Maíz chala,47564.5,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Maíz chala,50470.6,Ene-Dic,2025: Neutro
+Moquegua,2026,Maíz chala,39178.4,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Maíz chala,49588.0,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Maíz chala,49788.7,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Maíz chala,50894.1,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Maíz chala,49105.5,Ene-Dic,2025: Neutro
+Nacional,2026,Maíz chala,49060.6,Ene-Set,2026: Actual (Ene-Set)
+Tacna,2022,Maíz chala,43726.4,Ene-Dic,2022: Neutro / La Niña
+Tacna,2023,Maíz chala,44652.5,Ene-Dic,2023: El Niño Fuerte
+Tacna,2024,Maíz chala,43459.9,Ene-Dic,2024: Transición a Neutro
+Tacna,2025,Maíz chala,42699.2,Ene-Dic,2025: Neutro
+Tacna,2026,Maíz chala,42395.6,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Maíz chala,20796.1,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Maíz chala,20794.6,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Maíz chala,20724.9,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Maíz chala,20773.4,Ene-Dic,2025: Neutro
+Áncash,2026,Maíz chala,20671.6,Ene-Set,2026: Actual (Ene-Set)
+Amazonas,2022,Maíz choclo,5605.7,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Maíz choclo,5884.8,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Maíz choclo,6216.3,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Maíz choclo,6602.7,Ene-Dic,2025: Neutro
+Amazonas,2026,Maíz choclo,7552.2,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Maíz choclo,10337.0,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Maíz choclo,9458.6,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Maíz choclo,10935.2,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Maíz choclo,10042.5,Ene-Dic,2025: Neutro
+Apurímac,2026,Maíz choclo,9461.5,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Maíz choclo,15605.9,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Maíz choclo,15503.4,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Maíz choclo,15227.1,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Maíz choclo,9610.5,Ene-Dic,2025: Neutro
+Arequipa,2026,Maíz choclo,12910.4,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Maíz choclo,6103.2,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Maíz choclo,5741.5,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Maíz choclo,6808.2,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Maíz choclo,7846.4,Ene-Dic,2025: Neutro
+Ayacucho,2026,Maíz choclo,7285.2,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Maíz choclo,2581.8,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Maíz choclo,2574.8,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Maíz choclo,2803.7,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Maíz choclo,2851.1,Ene-Dic,2025: Neutro
+Cajamarca,2026,Maíz choclo,3610.0,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Maíz choclo,17550.4,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Maíz choclo,16245.6,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Maíz choclo,16606.6,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Maíz choclo,15689.7,Ene-Dic,2025: Neutro
+Cusco,2026,Maíz choclo,18202.7,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Maíz choclo,10168.5,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Maíz choclo,9549.0,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Maíz choclo,10051.2,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Maíz choclo,9551.6,Ene-Dic,2025: Neutro
+Huancavelica,2026,Maíz choclo,9629.4,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Maíz choclo,8708.7,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Maíz choclo,8748.4,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Maíz choclo,8549.6,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Maíz choclo,8432.1,Ene-Dic,2025: Neutro
+Huánuco,2026,Maíz choclo,8543.6,Ene-Set,2026: Actual (Ene-Set)
+Ica,2022,Maíz choclo,16250.7,Ene-Dic,2022: Neutro / La Niña
+Ica,2023,Maíz choclo,11636.0,Ene-Dic,2023: El Niño Fuerte
+Ica,2024,Maíz choclo,15972.5,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Maíz choclo,17070.8,Ene-Dic,2025: Neutro
+Ica,2026,Maíz choclo,11971.4,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Maíz choclo,13858.0,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Maíz choclo,14602.2,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Maíz choclo,15764.6,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Maíz choclo,16559.1,Ene-Dic,2025: Neutro
+Junín,2026,Maíz choclo,17678.7,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Maíz choclo,12580.3,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Maíz choclo,13056.6,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Maíz choclo,18054.6,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Maíz choclo,13225.2,Ene-Dic,2025: Neutro
+La Libertad,2026,Maíz choclo,12563.4,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Maíz choclo,7717.2,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Maíz choclo,9011.9,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Maíz choclo,7461.3,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Maíz choclo,7651.7,Ene-Dic,2025: Neutro
+Lambayeque,2026,Maíz choclo,7670.0,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Maíz choclo,16048.4,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Maíz choclo,14898.1,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Maíz choclo,14544.6,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Maíz choclo,15040.6,Ene-Dic,2025: Neutro
+Lima,2026,Maíz choclo,11447.1,Ene-Set,2026: Actual (Ene-Set)
+Lima Metropolitana,2022,Maíz choclo,13036.4,Ene-Dic,2022: Neutro / La Niña
+Lima Metropolitana,2023,Maíz choclo,13787.7,Ene-Dic,2023: El Niño Fuerte
+Lima Metropolitana,2024,Maíz choclo,14194.1,Ene-Dic,2024: Transición a Neutro
+Lima Metropolitana,2025,Maíz choclo,14639.6,Ene-Dic,2025: Neutro
+Loreto,2022,Maíz choclo,4197.5,Ene-Dic,2022: Neutro / La Niña
+Loreto,2023,Maíz choclo,4186.9,Ene-Dic,2023: El Niño Fuerte
+Loreto,2024,Maíz choclo,4210.0,Ene-Dic,2024: Transición a Neutro
+Loreto,2025,Maíz choclo,4196.8,Ene-Dic,2025: Neutro
+Loreto,2026,Maíz choclo,4160.3,Ene-Set,2026: Actual (Ene-Set)
+Moquegua,2022,Maíz choclo,23119.8,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2023,Maíz choclo,22471.6,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Maíz choclo,14465.5,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Maíz choclo,17730.0,Ene-Dic,2025: Neutro
+Moquegua,2026,Maíz choclo,12877.2,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Maíz choclo,9979.8,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Maíz choclo,9751.0,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Maíz choclo,10315.8,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Maíz choclo,10252.2,Ene-Dic,2025: Neutro
+Nacional,2026,Maíz choclo,10342.9,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Maíz choclo,13244.6,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Maíz choclo,13199.2,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Maíz choclo,12593.5,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Maíz choclo,13310.0,Ene-Dic,2025: Neutro
+Pasco,2026,Maíz choclo,14329.1,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Maíz choclo,5915.3,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Maíz choclo,5207.8,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Maíz choclo,4461.9,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Maíz choclo,4264.3,Ene-Dic,2025: Neutro
+Piura,2026,Maíz choclo,3084.0,Ene-Set,2026: Actual (Ene-Set)
+Puno,2023,Maíz choclo,10895.7,Ene-Dic,2023: El Niño Fuerte
+Tacna,2022,Maíz choclo,12433.8,Ene-Dic,2022: Neutro / La Niña
+Tacna,2023,Maíz choclo,13306.6,Ene-Dic,2023: El Niño Fuerte
+Tacna,2024,Maíz choclo,13964.5,Ene-Dic,2024: Transición a Neutro
+Tacna,2025,Maíz choclo,14824.3,Ene-Dic,2025: Neutro
+Tacna,2026,Maíz choclo,13691.2,Ene-Set,2026: Actual (Ene-Set)
+Tumbes,2022,Maíz choclo,7979.1,Ene-Dic,2022: Neutro / La Niña
+Tumbes,2023,Maíz choclo,5743.7,Ene-Dic,2023: El Niño Fuerte
+Tumbes,2024,Maíz choclo,6622.5,Ene-Dic,2024: Transición a Neutro
+Tumbes,2025,Maíz choclo,7326.7,Ene-Dic,2025: Neutro
+Tumbes,2026,Maíz choclo,7210.2,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Maíz choclo,15868.3,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Maíz choclo,16113.1,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Maíz choclo,16204.1,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Maíz choclo,15621.8,Ene-Dic,2025: Neutro
+Áncash,2026,Maíz choclo,15591.3,Ene-Set,2026: Actual (Ene-Set)
+Amazonas,2022,Oca,6369.2,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Oca,6368.4,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Oca,6166.7,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Oca,7000.0,Ene-Dic,2025: Neutro
+Amazonas,2026,Oca,7000.0,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Oca,9265.3,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Oca,11078.0,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Oca,10610.2,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Oca,10490.8,Ene-Dic,2025: Neutro
+Apurímac,2026,Oca,10035.0,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Oca,3079.3,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Oca,3248.1,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Oca,3323.8,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Oca,3479.0,Ene-Dic,2025: Neutro
+Arequipa,2026,Oca,3921.7,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Oca,5451.8,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Oca,6527.4,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Oca,7434.0,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Oca,10462.1,Ene-Dic,2025: Neutro
+Ayacucho,2026,Oca,11333.5,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Oca,4404.8,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Oca,4478.2,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Oca,4475.6,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Oca,3960.8,Ene-Dic,2025: Neutro
+Cajamarca,2026,Oca,4914.4,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Oca,10488.6,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Oca,9552.7,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Oca,9941.5,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Oca,12083.2,Ene-Dic,2025: Neutro
+Cusco,2026,Oca,11994.1,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Oca,5612.0,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Oca,6191.1,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Oca,7948.2,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Oca,7685.4,Ene-Dic,2025: Neutro
+Huancavelica,2026,Oca,7397.4,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Oca,7560.5,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Oca,7536.4,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Oca,7649.2,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Oca,7943.8,Ene-Dic,2025: Neutro
+Huánuco,2026,Oca,8041.1,Ene-Set,2026: Actual (Ene-Set)
+Ica,2025,Oca,3146.7,Ene-Dic,2025: Neutro
+Ica,2026,Oca,3000.0,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Oca,6928.9,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Oca,7182.6,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Oca,8238.2,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Oca,9076.8,Ene-Dic,2025: Neutro
+Junín,2026,Oca,9375.6,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Oca,6185.4,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Oca,6279.5,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Oca,6802.6,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Oca,6720.8,Ene-Dic,2025: Neutro
+La Libertad,2026,Oca,7260.7,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Oca,2000.0,Ene-Dic,2022: Neutro / La Niña
+Lima,2022,Oca,3171.7,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Oca,2525.7,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Oca,3152.5,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Oca,3828.6,Ene-Dic,2025: Neutro
+Lima,2026,Oca,4166.4,Ene-Set,2026: Actual (Ene-Set)
+Moquegua,2022,Oca,6431.5,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2023,Oca,6653.9,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Oca,7029.3,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Oca,7653.4,Ene-Dic,2025: Neutro
+Moquegua,2026,Oca,7827.2,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Oca,7422.8,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Oca,7355.3,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Oca,9770.7,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Oca,9416.3,Ene-Dic,2025: Neutro
+Nacional,2026,Oca,10307.5,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Oca,8513.5,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Oca,8473.8,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Oca,10281.3,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Oca,9725.1,Ene-Dic,2025: Neutro
+Pasco,2026,Oca,9281.9,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Oca,2722.5,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Oca,2859.5,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Oca,2770.7,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Oca,2349.1,Ene-Dic,2025: Neutro
+Piura,2026,Oca,3313.5,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Oca,8798.3,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Oca,7605.7,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Oca,15976.6,Ene-Dic,2024: Transición a Neutro
+Puno,2025,Oca,12479.0,Ene-Dic,2025: Neutro
+Puno,2026,Oca,15575.7,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Oca,4100.0,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Oca,4132.8,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Oca,4121.9,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Oca,4128.0,Ene-Dic,2025: Neutro
+Áncash,2026,Oca,4122.5,Ene-Set,2026: Actual (Ene-Set)
+Amazonas,2022,Olluco,6471.0,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Olluco,6783.7,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Olluco,6746.3,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Olluco,6583.5,Ene-Dic,2025: Neutro
+Amazonas,2026,Olluco,6855.5,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Olluco,11076.8,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Olluco,11857.6,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Olluco,12135.3,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Olluco,12645.2,Ene-Dic,2025: Neutro
+Apurímac,2026,Olluco,13295.0,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Olluco,3379.3,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Olluco,3170.9,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Olluco,3155.8,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Olluco,3318.4,Ene-Dic,2025: Neutro
+Arequipa,2026,Olluco,3777.7,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Olluco,6086.4,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Olluco,7309.2,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Olluco,7672.1,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Olluco,9874.3,Ene-Dic,2025: Neutro
+Ayacucho,2026,Olluco,10842.0,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Olluco,4965.7,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Olluco,4864.8,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Olluco,4758.3,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Olluco,4491.4,Ene-Dic,2025: Neutro
+Cajamarca,2026,Olluco,5173.4,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Olluco,10273.8,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Olluco,8963.9,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Olluco,9768.0,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Olluco,10770.3,Ene-Dic,2025: Neutro
+Cusco,2026,Olluco,10696.1,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Olluco,6971.2,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Olluco,6965.2,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Olluco,8676.7,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Olluco,8570.8,Ene-Dic,2025: Neutro
+Huancavelica,2026,Olluco,7566.7,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Olluco,10481.8,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Olluco,10394.6,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Olluco,10131.9,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Olluco,10456.3,Ene-Dic,2025: Neutro
+Huánuco,2026,Olluco,10338.7,Ene-Set,2026: Actual (Ene-Set)
+Ica,2022,Olluco,3130.0,Ene-Dic,2022: Neutro / La Niña
+Ica,2023,Olluco,3110.0,Ene-Dic,2023: El Niño Fuerte
+Ica,2024,Olluco,2860.9,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Olluco,2228.1,Ene-Dic,2025: Neutro
+Ica,2026,Olluco,2018.9,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Olluco,7693.1,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Olluco,7988.1,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Olluco,8750.3,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Olluco,9237.3,Ene-Dic,2025: Neutro
+Junín,2026,Olluco,9850.5,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Olluco,6498.6,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Olluco,6456.6,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Olluco,6958.0,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Olluco,6957.5,Ene-Dic,2025: Neutro
+La Libertad,2026,Olluco,7795.2,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Olluco,1986.4,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Olluco,4144.6,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Olluco,2878.2,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Olluco,2016.1,Ene-Dic,2025: Neutro
+Lambayeque,2026,Olluco,2181.1,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Olluco,3114.9,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Olluco,3543.2,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Olluco,3488.7,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Olluco,4019.8,Ene-Dic,2025: Neutro
+Lima,2026,Olluco,3775.4,Ene-Set,2026: Actual (Ene-Set)
+Moquegua,2022,Olluco,6190.0,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2023,Olluco,6500.0,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Olluco,6800.0,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Olluco,6200.0,Ene-Dic,2025: Neutro
+Moquegua,2026,Olluco,6480.0,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Olluco,7689.6,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Olluco,7737.2,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Olluco,8340.1,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Olluco,8756.3,Ene-Dic,2025: Neutro
+Nacional,2026,Olluco,9006.8,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Olluco,9459.6,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Olluco,10350.6,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Olluco,10983.3,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Olluco,10475.7,Ene-Dic,2025: Neutro
+Pasco,2026,Olluco,10563.7,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Olluco,2584.7,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Olluco,2559.5,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Olluco,3383.2,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Olluco,3116.4,Ene-Dic,2025: Neutro
+Piura,2026,Olluco,3796.0,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Olluco,7018.6,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Olluco,5903.4,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Olluco,8436.5,Ene-Dic,2024: Transición a Neutro
+Puno,2025,Olluco,7933.6,Ene-Dic,2025: Neutro
+Puno,2026,Olluco,8409.3,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Olluco,4725.7,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Olluco,4835.2,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Olluco,5067.7,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Olluco,5058.6,Ene-Dic,2025: Neutro
+Áncash,2026,Olluco,5023.7,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Pallar grano seco,2500.0,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Pallar grano seco,2360.0,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Pallar grano seco,2325.0,Ene-Dic,2024: Transición a Neutro
+Arequipa,2022,Pallar grano seco,1795.7,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Pallar grano seco,2166.7,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Pallar grano seco,2300.0,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Pallar grano seco,2320.0,Ene-Dic,2025: Neutro
+Arequipa,2026,Pallar grano seco,2379.9,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Pallar grano seco,2139.5,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Pallar grano seco,2400.0,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Pallar grano seco,1923.1,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Pallar grano seco,2333.3,Ene-Dic,2025: Neutro
+Ayacucho,2026,Pallar grano seco,1933.3,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Pallar grano seco,2535.7,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Pallar grano seco,2320.0,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2025,Pallar grano seco,3225.0,Ene-Dic,2025: Neutro
+Ica,2022,Pallar grano seco,1355.7,Ene-Dic,2022: Neutro / La Niña
+Ica,2023,Pallar grano seco,1355.6,Ene-Dic,2023: El Niño Fuerte
+Ica,2024,Pallar grano seco,1453.6,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Pallar grano seco,1792.7,Ene-Dic,2025: Neutro
+Ica,2026,Pallar grano seco,1867.4,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Pallar grano seco,1975.6,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Pallar grano seco,1217.4,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Pallar grano seco,2077.9,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Pallar grano seco,2007.1,Ene-Dic,2025: Neutro
+Lambayeque,2022,Pallar grano seco,1211.8,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Pallar grano seco,2052.5,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Pallar grano seco,2137.9,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Pallar grano seco,1842.8,Ene-Dic,2025: Neutro
+Lambayeque,2026,Pallar grano seco,1392.1,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Pallar grano seco,2300.0,Ene-Dic,2022: Neutro / La Niña
+Lima,2024,Pallar grano seco,4300.0,Ene-Dic,2024: Transición a Neutro
+Nacional,2022,Pallar grano seco,1331.0,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Pallar grano seco,1716.6,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Pallar grano seco,1983.8,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Pallar grano seco,1832.6,Ene-Dic,2025: Neutro
+Nacional,2026,Pallar grano seco,1439.0,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Pallar grano seco,1500.0,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Pallar grano seco,1538.5,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Pallar grano seco,1500.0,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Pallar grano seco,1571.4,Ene-Dic,2025: Neutro
+Áncash,2026,Pallar grano seco,1500.0,Ene-Set,2026: Actual (Ene-Set)
+Amazonas,2022,Papa,17807.2,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Papa,18091.9,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Papa,18176.4,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Papa,18468.8,Ene-Dic,2025: Neutro
+Amazonas,2026,Papa,18746.2,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Papa,18461.7,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Papa,20470.6,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Papa,20383.7,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Papa,21739.8,Ene-Dic,2025: Neutro
+Apurímac,2026,Papa,22373.2,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Papa,38199.4,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Papa,35327.9,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Papa,34170.5,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Papa,36355.2,Ene-Dic,2025: Neutro
+Arequipa,2026,Papa,37612.7,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Papa,18132.1,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Papa,20725.0,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Papa,21798.9,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Papa,24880.7,Ene-Dic,2025: Neutro
+Ayacucho,2026,Papa,26242.5,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Papa,13107.0,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Papa,12956.3,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Papa,13528.9,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Papa,13613.1,Ene-Dic,2025: Neutro
+Cajamarca,2026,Papa,14418.2,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Papa,15480.9,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Papa,14904.3,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Papa,16171.4,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Papa,17767.6,Ene-Dic,2025: Neutro
+Cusco,2026,Papa,19702.2,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Papa,14285.7,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Papa,14783.1,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Papa,15288.4,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Papa,15243.8,Ene-Dic,2025: Neutro
+Huancavelica,2026,Papa,15617.4,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Papa,17625.6,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Papa,18067.1,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Papa,18054.2,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Papa,21559.6,Ene-Dic,2025: Neutro
+Huánuco,2026,Papa,18036.7,Ene-Set,2026: Actual (Ene-Set)
+Ica,2022,Papa,37344.8,Ene-Dic,2022: Neutro / La Niña
+Ica,2023,Papa,33086.5,Ene-Dic,2023: El Niño Fuerte
+Ica,2024,Papa,36953.0,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Papa,35383.1,Ene-Dic,2025: Neutro
+Ica,2026,Papa,36537.5,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Papa,18230.6,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Papa,19462.2,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Papa,20818.2,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Papa,21777.1,Ene-Dic,2025: Neutro
+Junín,2026,Papa,23254.8,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Papa,22301.7,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Papa,22214.4,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Papa,22469.1,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Papa,22013.2,Ene-Dic,2025: Neutro
+La Libertad,2026,Papa,22497.7,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Papa,6044.4,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Papa,6660.2,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Papa,6623.3,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Papa,6310.6,Ene-Dic,2025: Neutro
+Lambayeque,2026,Papa,6228.8,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Papa,26252.5,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Papa,21621.6,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Papa,27244.8,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Papa,26798.6,Ene-Dic,2025: Neutro
+Lima,2026,Papa,20512.0,Ene-Set,2026: Actual (Ene-Set)
+Lima Metropolitana,2022,Papa,26402.4,Ene-Dic,2022: Neutro / La Niña
+Lima Metropolitana,2023,Papa,29388.3,Ene-Dic,2023: El Niño Fuerte
+Lima Metropolitana,2024,Papa,28800.0,Ene-Dic,2024: Transición a Neutro
+Lima Metropolitana,2025,Papa,30026.8,Ene-Dic,2025: Neutro
+Lima Metropolitana,2026,Papa,31608.9,Ene-Set,2026: Actual (Ene-Set)
+Moquegua,2022,Papa,12190.1,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2023,Papa,12693.2,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Papa,13813.8,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Papa,13390.1,Ene-Dic,2025: Neutro
+Moquegua,2026,Papa,15778.4,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Papa,17625.0,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Papa,17325.9,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Papa,19691.3,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Papa,20562.0,Ene-Dic,2025: Neutro
+Nacional,2026,Papa,20908.0,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Papa,17701.2,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Papa,18636.2,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Papa,18299.7,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Papa,20048.5,Ene-Dic,2025: Neutro
+Pasco,2026,Papa,21086.1,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Papa,10752.9,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Papa,10978.6,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Papa,11208.0,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Papa,10799.6,Ene-Dic,2025: Neutro
+Piura,2026,Papa,11383.3,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Papa,15826.6,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Papa,10846.3,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Papa,21306.7,Ene-Dic,2024: Transición a Neutro
+Puno,2025,Papa,19690.7,Ene-Dic,2025: Neutro
+Puno,2026,Papa,20760.7,Ene-Set,2026: Actual (Ene-Set)
+Tacna,2022,Papa,20429.7,Ene-Dic,2022: Neutro / La Niña
+Tacna,2023,Papa,19889.4,Ene-Dic,2023: El Niño Fuerte
+Tacna,2024,Papa,18616.5,Ene-Dic,2024: Transición a Neutro
+Tacna,2025,Papa,18632.0,Ene-Dic,2025: Neutro
+Tacna,2026,Papa,18783.2,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Papa,12707.0,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Papa,12869.1,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Papa,12365.0,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Papa,12746.1,Ene-Dic,2025: Neutro
+Áncash,2026,Papa,12364.3,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Piquillo,30090.5,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Piquillo,29990.1,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Piquillo,33620.7,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Piquillo,33125.0,Ene-Dic,2025: Neutro
+La Libertad,2026,Piquillo,29512.7,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Piquillo,35555.6,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Piquillo,24813.6,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Piquillo,32057.4,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Piquillo,24781.3,Ene-Dic,2025: Neutro
+Lambayeque,2026,Piquillo,24545.5,Ene-Set,2026: Actual (Ene-Set)
+Lima,2023,Piquillo,5000.0,Ene-Dic,2023: El Niño Fuerte
+Lima,2026,Piquillo,5142.9,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Piquillo,25810.5,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Piquillo,24251.8,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Piquillo,24987.4,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Piquillo,27473.2,Ene-Dic,2025: Neutro
+Nacional,2026,Piquillo,27520.2,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Piquillo,19682.8,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Piquillo,20716.8,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Piquillo,18697.4,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Piquillo,23977.4,Ene-Dic,2025: Neutro
+Piura,2026,Piquillo,21169.9,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Páprika,5711.7,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Páprika,6509.1,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Páprika,6098.5,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Páprika,5900.3,Ene-Dic,2025: Neutro
+Arequipa,2026,Páprika,6214.4,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Páprika,4800.0,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Páprika,6231.0,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Páprika,16478.1,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Páprika,13415.7,Ene-Dic,2025: Neutro
+Cajamarca,2026,Páprika,17500.0,Ene-Set,2026: Actual (Ene-Set)
+Ica,2022,Páprika,6441.1,Ene-Dic,2022: Neutro / La Niña
+Ica,2023,Páprika,5928.2,Ene-Dic,2023: El Niño Fuerte
+Ica,2024,Páprika,5684.1,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Páprika,6065.2,Ene-Dic,2025: Neutro
+Ica,2026,Páprika,5875.6,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Páprika,10610.3,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Páprika,10808.7,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Páprika,11103.4,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Páprika,10040.5,Ene-Dic,2025: Neutro
+La Libertad,2026,Páprika,8968.9,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Páprika,6617.3,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Páprika,5137.8,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Páprika,2546.9,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Páprika,2818.8,Ene-Dic,2025: Neutro
+Lambayeque,2026,Páprika,5975.3,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Páprika,6535.1,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Páprika,14797.2,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Páprika,9221.9,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Páprika,6179.6,Ene-Dic,2025: Neutro
+Lima,2026,Páprika,6377.3,Ene-Set,2026: Actual (Ene-Set)
+Moquegua,2024,Páprika,7000.0,Ene-Dic,2024: Transición a Neutro
+Nacional,2022,Páprika,6002.7,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Páprika,9728.9,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Páprika,7431.2,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Páprika,5944.0,Ene-Dic,2025: Neutro
+Nacional,2026,Páprika,6055.0,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Páprika,4082.9,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Páprika,6673.1,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Páprika,6141.1,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Páprika,3454.0,Ene-Dic,2025: Neutro
+Piura,2026,Páprika,4240.5,Ene-Set,2026: Actual (Ene-Set)
+Tacna,2022,Páprika,8043.5,Ene-Dic,2022: Neutro / La Niña
+Tacna,2023,Páprika,9807.7,Ene-Dic,2023: El Niño Fuerte
+Tacna,2024,Páprika,8800.0,Ene-Dic,2024: Transición a Neutro
+Tacna,2025,Páprika,7892.9,Ene-Dic,2025: Neutro
+Tacna,2026,Páprika,8000.0,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Páprika,5291.1,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Páprika,5157.0,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Páprika,5312.7,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Páprika,5277.3,Ene-Dic,2025: Neutro
+Áncash,2026,Páprika,5251.6,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Quinua,2388.3,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Quinua,2493.2,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Quinua,2436.0,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Quinua,2790.4,Ene-Dic,2025: Neutro
+Apurímac,2026,Quinua,2752.6,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Quinua,3677.3,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Quinua,3775.9,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Quinua,3826.4,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Quinua,4069.0,Ene-Dic,2025: Neutro
+Arequipa,2026,Quinua,3846.4,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Quinua,1836.0,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Quinua,2034.9,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Quinua,2394.4,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Quinua,2558.5,Ene-Dic,2025: Neutro
+Ayacucho,2026,Quinua,2642.0,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Quinua,1345.2,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Quinua,1331.2,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Quinua,1254.9,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Quinua,1209.3,Ene-Dic,2025: Neutro
+Cajamarca,2026,Quinua,1176.4,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Quinua,2691.3,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Quinua,1816.2,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Quinua,1873.0,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Quinua,2379.5,Ene-Dic,2025: Neutro
+Cusco,2026,Quinua,2599.1,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Quinua,1572.0,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Quinua,1666.6,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Quinua,1882.0,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Quinua,2039.3,Ene-Dic,2025: Neutro
+Huancavelica,2026,Quinua,2062.0,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Quinua,1137.8,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Quinua,1221.3,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Quinua,1245.1,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Quinua,1260.8,Ene-Dic,2025: Neutro
+Huánuco,2026,Quinua,1264.9,Ene-Set,2026: Actual (Ene-Set)
+Ica,2022,Quinua,2717.8,Ene-Dic,2022: Neutro / La Niña
+Ica,2023,Quinua,2428.0,Ene-Dic,2023: El Niño Fuerte
+Ica,2024,Quinua,2210.5,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Quinua,1887.1,Ene-Dic,2025: Neutro
+Ica,2026,Quinua,2400.0,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Quinua,2312.9,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Quinua,2192.5,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Quinua,2471.4,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Quinua,2490.1,Ene-Dic,2025: Neutro
+Junín,2026,Quinua,2488.5,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Quinua,1505.5,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Quinua,2597.1,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Quinua,2566.3,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Quinua,2988.4,Ene-Dic,2025: Neutro
+La Libertad,2026,Quinua,1967.4,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Quinua,2967.7,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Quinua,2000.0,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2026,Quinua,1500.0,Ene-Set,2026: Actual (Ene-Set)
+Lima,2023,Quinua,7000.0,Ene-Dic,2023: El Niño Fuerte
+Lima Metropolitana,2022,Quinua,2157.0,Ene-Dic,2022: Neutro / La Niña
+Lima Metropolitana,2023,Quinua,2270.0,Ene-Dic,2023: El Niño Fuerte
+Lima Metropolitana,2024,Quinua,2364.8,Ene-Dic,2024: Transición a Neutro
+Lima Metropolitana,2025,Quinua,2480.0,Ene-Dic,2025: Neutro
+Moquegua,2022,Quinua,1086.8,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2023,Quinua,1130.0,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Quinua,1180.0,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Quinua,1140.0,Ene-Dic,2025: Neutro
+Moquegua,2026,Quinua,1190.0,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Quinua,1639.2,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Quinua,1834.4,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Quinua,1797.2,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Quinua,1875.7,Ene-Dic,2025: Neutro
+Nacional,2026,Quinua,1855.6,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Quinua,1225.8,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Quinua,742.6,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Quinua,1260.2,Ene-Dic,2024: Transición a Neutro
+Puno,2025,Quinua,1135.1,Ene-Dic,2025: Neutro
+Puno,2026,Quinua,1217.8,Ene-Set,2026: Actual (Ene-Set)
+Tacna,2022,Quinua,2231.1,Ene-Dic,2022: Neutro / La Niña
+Tacna,2023,Quinua,2208.0,Ene-Dic,2023: El Niño Fuerte
+Tacna,2024,Quinua,2025.5,Ene-Dic,2024: Transición a Neutro
+Tacna,2025,Quinua,1990.2,Ene-Dic,2025: Neutro
+Tacna,2026,Quinua,2000.0,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Quinua,1200.0,Ene-Dic,2022: Neutro / La Niña
+Áncash,2025,Quinua,1103.3,Ene-Dic,2025: Neutro
+Amazonas,2022,Tomate,8136.9,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Tomate,8099.4,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Tomate,8116.8,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Tomate,8500.0,Ene-Dic,2025: Neutro
+Amazonas,2026,Tomate,8048.4,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Tomate,19040.8,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Tomate,19325.7,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Tomate,18082.6,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Tomate,19448.7,Ene-Dic,2025: Neutro
+Apurímac,2026,Tomate,18024.8,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Tomate,50018.4,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Tomate,50055.2,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Tomate,47417.9,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Tomate,47286.3,Ene-Dic,2025: Neutro
+Arequipa,2026,Tomate,50384.1,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Tomate,14538.5,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Tomate,13276.6,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Tomate,14024.1,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Tomate,16011.0,Ene-Dic,2025: Neutro
+Ayacucho,2026,Tomate,16982.0,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Tomate,7746.5,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Tomate,7607.3,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Tomate,9027.8,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Tomate,8391.4,Ene-Dic,2025: Neutro
+Cajamarca,2026,Tomate,6732.0,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Tomate,14674.6,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Tomate,12888.9,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Tomate,16027.0,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Tomate,8451.9,Ene-Dic,2025: Neutro
+Cusco,2026,Tomate,16284.0,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Tomate,13934.6,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Tomate,13739.1,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Tomate,11819.4,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Tomate,16147.3,Ene-Dic,2025: Neutro
+Huancavelica,2026,Tomate,15793.5,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Tomate,18243.1,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Tomate,17897.7,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Tomate,17042.3,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Tomate,17166.7,Ene-Dic,2025: Neutro
+Huánuco,2026,Tomate,18883.7,Ene-Set,2026: Actual (Ene-Set)
+Ica,2022,Tomate,102040.2,Ene-Dic,2022: Neutro / La Niña
+Ica,2023,Tomate,102762.2,Ene-Dic,2023: El Niño Fuerte
+Ica,2024,Tomate,105046.3,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Tomate,110346.2,Ene-Dic,2025: Neutro
+Ica,2026,Tomate,101196.6,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Tomate,12250.0,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Tomate,12366.7,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Tomate,12371.4,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Tomate,13122.2,Ene-Dic,2025: Neutro
+Junín,2026,Tomate,13620.0,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Tomate,28240.6,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Tomate,30545.6,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Tomate,31007.6,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Tomate,38749.7,Ene-Dic,2025: Neutro
+La Libertad,2026,Tomate,35969.2,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Tomate,24376.2,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Tomate,23292.0,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Tomate,23159.2,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Tomate,21330.3,Ene-Dic,2025: Neutro
+Lambayeque,2026,Tomate,21497.8,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Tomate,31889.1,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Tomate,33449.1,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Tomate,29973.5,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Tomate,27633.7,Ene-Dic,2025: Neutro
+Lima,2026,Tomate,29804.9,Ene-Set,2026: Actual (Ene-Set)
+Lima Metropolitana,2022,Tomate,23201.3,Ene-Dic,2022: Neutro / La Niña
+Lima Metropolitana,2023,Tomate,23783.9,Ene-Dic,2023: El Niño Fuerte
+Lima Metropolitana,2024,Tomate,23152.6,Ene-Dic,2024: Transición a Neutro
+Lima Metropolitana,2025,Tomate,23488.7,Ene-Dic,2025: Neutro
+Lima Metropolitana,2026,Tomate,21795.1,Ene-Set,2026: Actual (Ene-Set)
+Loreto,2022,Tomate,3357.5,Ene-Dic,2022: Neutro / La Niña
+Loreto,2023,Tomate,3339.1,Ene-Dic,2023: El Niño Fuerte
+Loreto,2024,Tomate,3325.1,Ene-Dic,2024: Transición a Neutro
+Loreto,2025,Tomate,3324.0,Ene-Dic,2025: Neutro
+Loreto,2026,Tomate,3348.1,Ene-Set,2026: Actual (Ene-Set)
+Madre de Dios,2022,Tomate,9750.0,Ene-Dic,2022: Neutro / La Niña
+Madre de Dios,2023,Tomate,9000.0,Ene-Dic,2023: El Niño Fuerte
+Madre de Dios,2024,Tomate,12500.0,Ene-Dic,2024: Transición a Neutro
+Moquegua,2022,Tomate,31189.9,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2023,Tomate,31444.4,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Tomate,11090.9,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Tomate,20058.3,Ene-Dic,2025: Neutro
+Moquegua,2026,Tomate,21617.5,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Tomate,41307.5,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Tomate,43336.3,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Tomate,44058.5,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Tomate,45560.2,Ene-Dic,2025: Neutro
+Nacional,2026,Tomate,41539.6,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2023,Tomate,15200.0,Ene-Dic,2023: El Niño Fuerte
+Piura,2022,Tomate,20174.3,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Tomate,15470.1,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Tomate,22372.3,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Tomate,18872.3,Ene-Dic,2025: Neutro
+Piura,2026,Tomate,31276.6,Ene-Set,2026: Actual (Ene-Set)
+San Martín,2022,Tomate,12496.0,Ene-Dic,2022: Neutro / La Niña
+San Martín,2023,Tomate,12144.0,Ene-Dic,2023: El Niño Fuerte
+San Martín,2024,Tomate,11548.0,Ene-Dic,2024: Transición a Neutro
+San Martín,2025,Tomate,10611.5,Ene-Dic,2025: Neutro
+San Martín,2026,Tomate,11248.1,Ene-Set,2026: Actual (Ene-Set)
+Tacna,2022,Tomate,38883.1,Ene-Dic,2022: Neutro / La Niña
+Tacna,2023,Tomate,42012.8,Ene-Dic,2023: El Niño Fuerte
+Tacna,2024,Tomate,40620.4,Ene-Dic,2024: Transición a Neutro
+Tacna,2025,Tomate,41240.0,Ene-Dic,2025: Neutro
+Tacna,2026,Tomate,40324.3,Ene-Set,2026: Actual (Ene-Set)
+Tumbes,2022,Tomate,12136.2,Ene-Dic,2022: Neutro / La Niña
+Tumbes,2023,Tomate,21831.3,Ene-Dic,2023: El Niño Fuerte
+Tumbes,2024,Tomate,25973.2,Ene-Dic,2024: Transición a Neutro
+Tumbes,2025,Tomate,22141.9,Ene-Dic,2025: Neutro
+Tumbes,2026,Tomate,21404.6,Ene-Set,2026: Actual (Ene-Set)
+Ucayali,2022,Tomate,7024.5,Ene-Dic,2022: Neutro / La Niña
+Ucayali,2023,Tomate,6196.3,Ene-Dic,2023: El Niño Fuerte
+Ucayali,2024,Tomate,7124.0,Ene-Dic,2024: Transición a Neutro
+Ucayali,2025,Tomate,7237.7,Ene-Dic,2025: Neutro
+Ucayali,2026,Tomate,7458.3,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Tomate,21020.8,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Tomate,20895.7,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Tomate,21006.6,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Tomate,20957.4,Ene-Dic,2025: Neutro
+Áncash,2026,Tomate,20925.0,Ene-Set,2026: Actual (Ene-Set)
+Amazonas,2022,Trigo,952.4,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Trigo,951.5,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Trigo,952.6,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Trigo,951.7,Ene-Dic,2025: Neutro
+Amazonas,2026,Trigo,1557.3,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Trigo,2533.7,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Trigo,2555.3,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Trigo,2732.0,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Trigo,2636.3,Ene-Dic,2025: Neutro
+Apurímac,2026,Trigo,2772.7,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Trigo,5961.1,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Trigo,6506.6,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Trigo,6416.1,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Trigo,4520.1,Ene-Dic,2025: Neutro
+Arequipa,2026,Trigo,3461.5,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Trigo,1592.2,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Trigo,1940.2,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Trigo,2116.5,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Trigo,2282.5,Ene-Dic,2025: Neutro
+Ayacucho,2026,Trigo,2387.7,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Trigo,992.3,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Trigo,1005.2,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Trigo,958.6,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Trigo,1005.1,Ene-Dic,2025: Neutro
+Cajamarca,2026,Trigo,962.1,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Trigo,2347.5,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Trigo,1969.5,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Trigo,2219.8,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Trigo,2205.5,Ene-Dic,2025: Neutro
+Cusco,2026,Trigo,2563.1,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Trigo,1578.4,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Trigo,1626.8,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Trigo,1773.5,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Trigo,1748.6,Ene-Dic,2025: Neutro
+Huancavelica,2026,Trigo,1865.6,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Trigo,1622.1,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Trigo,1620.9,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Trigo,1581.9,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Trigo,1624.2,Ene-Dic,2025: Neutro
+Huánuco,2026,Trigo,1670.8,Ene-Set,2026: Actual (Ene-Set)
+Ica,2022,Trigo,2257.9,Ene-Dic,2022: Neutro / La Niña
+Ica,2023,Trigo,2135.9,Ene-Dic,2023: El Niño Fuerte
+Ica,2024,Trigo,2277.6,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Trigo,2346.8,Ene-Dic,2025: Neutro
+Ica,2026,Trigo,2342.9,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Trigo,2540.3,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Trigo,2454.9,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Trigo,2798.9,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Trigo,2754.0,Ene-Dic,2025: Neutro
+Junín,2026,Trigo,2712.7,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Trigo,2309.6,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Trigo,2372.2,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Trigo,2373.5,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Trigo,2298.3,Ene-Dic,2025: Neutro
+La Libertad,2026,Trigo,2289.6,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Trigo,918.6,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Trigo,1004.3,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Trigo,901.7,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Trigo,900.0,Ene-Dic,2025: Neutro
+Lambayeque,2026,Trigo,947.6,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Trigo,2069.4,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Trigo,2236.8,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Trigo,2897.6,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Trigo,2618.6,Ene-Dic,2025: Neutro
+Lima,2026,Trigo,2166.9,Ene-Set,2026: Actual (Ene-Set)
+Lima Metropolitana,2022,Trigo,7797.5,Ene-Dic,2022: Neutro / La Niña
+Lima Metropolitana,2023,Trigo,7810.0,Ene-Dic,2023: El Niño Fuerte
+Lima Metropolitana,2024,Trigo,7789.5,Ene-Dic,2024: Transición a Neutro
+Lima Metropolitana,2025,Trigo,2685.0,Ene-Dic,2025: Neutro
+Moquegua,2022,Trigo,1136.6,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2023,Trigo,1163.3,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Trigo,1275.2,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Trigo,1363.0,Ene-Dic,2025: Neutro
+Moquegua,2026,Trigo,1608.6,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Trigo,1767.1,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Trigo,1743.0,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Trigo,1776.5,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Trigo,1802.5,Ene-Dic,2025: Neutro
+Nacional,2026,Trigo,1832.9,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Trigo,1781.7,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Trigo,1690.5,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Trigo,2214.0,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Trigo,1800.3,Ene-Dic,2025: Neutro
+Pasco,2026,Trigo,1847.8,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Trigo,997.6,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Trigo,1127.9,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Trigo,1147.4,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Trigo,1432.2,Ene-Dic,2025: Neutro
+Piura,2026,Trigo,1287.4,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Trigo,1242.0,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Trigo,1006.5,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Trigo,1573.6,Ene-Dic,2024: Transición a Neutro
+Puno,2025,Trigo,1514.5,Ene-Dic,2025: Neutro
+Puno,2026,Trigo,1514.5,Ene-Set,2026: Actual (Ene-Set)
+Tacna,2022,Trigo,3000.0,Ene-Dic,2022: Neutro / La Niña
+Tacna,2025,Trigo,3000.0,Ene-Dic,2025: Neutro
+Áncash,2022,Trigo,1037.1,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Trigo,1064.2,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Trigo,1054.4,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Trigo,1060.8,Ene-Dic,2025: Neutro
+Áncash,2026,Trigo,1058.7,Ene-Set,2026: Actual (Ene-Set)
+Amazonas,2022,Yuca,15953.0,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Yuca,15816.2,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Yuca,16265.9,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Yuca,16733.0,Ene-Dic,2025: Neutro
+Amazonas,2026,Yuca,16832.3,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Yuca,12637.1,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Yuca,10512.8,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Yuca,9243.4,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Yuca,9798.1,Ene-Dic,2025: Neutro
+Apurímac,2026,Yuca,12330.0,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Yuca,15386.8,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Yuca,15470.2,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Yuca,15702.4,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Yuca,14781.7,Ene-Dic,2025: Neutro
+Arequipa,2026,Yuca,14074.3,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Yuca,11065.4,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Yuca,10986.6,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Yuca,10957.8,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Yuca,11285.6,Ene-Dic,2025: Neutro
+Ayacucho,2026,Yuca,11982.0,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Yuca,8320.0,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Yuca,8196.6,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Yuca,7797.4,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Yuca,7773.7,Ene-Dic,2025: Neutro
+Cajamarca,2026,Yuca,7783.5,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Yuca,9387.4,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Yuca,9181.1,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Yuca,9983.5,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Yuca,8728.9,Ene-Dic,2025: Neutro
+Cusco,2026,Yuca,9702.0,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2026,Yuca,11500.0,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Yuca,15017.1,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Yuca,15488.0,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Yuca,16409.4,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Yuca,17721.8,Ene-Dic,2025: Neutro
+Huánuco,2026,Yuca,15250.8,Ene-Set,2026: Actual (Ene-Set)
+Ica,2022,Yuca,23173.5,Ene-Dic,2022: Neutro / La Niña
+Ica,2023,Yuca,22726.5,Ene-Dic,2023: El Niño Fuerte
+Ica,2024,Yuca,23018.3,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Yuca,25055.6,Ene-Dic,2025: Neutro
+Ica,2026,Yuca,25013.9,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Yuca,14271.6,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Yuca,14902.0,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Yuca,15880.0,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Yuca,15576.9,Ene-Dic,2025: Neutro
+Junín,2026,Yuca,14754.4,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Yuca,16541.4,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Yuca,16679.3,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Yuca,17335.8,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Yuca,17358.8,Ene-Dic,2025: Neutro
+La Libertad,2026,Yuca,18509.4,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Yuca,12040.9,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Yuca,11059.0,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Yuca,10398.7,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Yuca,10191.7,Ene-Dic,2025: Neutro
+Lambayeque,2026,Yuca,11031.4,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Yuca,37131.3,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Yuca,37974.7,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Yuca,36477.0,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Yuca,30952.5,Ene-Dic,2025: Neutro
+Lima,2026,Yuca,29629.0,Ene-Set,2026: Actual (Ene-Set)
+Lima Metropolitana,2022,Yuca,17462.5,Ene-Dic,2022: Neutro / La Niña
+Lima Metropolitana,2023,Yuca,17290.3,Ene-Dic,2023: El Niño Fuerte
+Lima Metropolitana,2024,Yuca,17332.1,Ene-Dic,2024: Transición a Neutro
+Lima Metropolitana,2025,Yuca,16873.3,Ene-Dic,2025: Neutro
+Lima Metropolitana,2026,Yuca,17283.4,Ene-Set,2026: Actual (Ene-Set)
+Loreto,2022,Yuca,10251.3,Ene-Dic,2022: Neutro / La Niña
+Loreto,2023,Yuca,10250.0,Ene-Dic,2023: El Niño Fuerte
+Loreto,2024,Yuca,10240.4,Ene-Dic,2024: Transición a Neutro
+Loreto,2025,Yuca,10234.0,Ene-Dic,2025: Neutro
+Loreto,2026,Yuca,10211.3,Ene-Set,2026: Actual (Ene-Set)
+Madre de Dios,2022,Yuca,14220.6,Ene-Dic,2022: Neutro / La Niña
+Madre de Dios,2023,Yuca,15684.2,Ene-Dic,2023: El Niño Fuerte
+Madre de Dios,2024,Yuca,16222.3,Ene-Dic,2024: Transición a Neutro
+Madre de Dios,2025,Yuca,15675.2,Ene-Dic,2025: Neutro
+Madre de Dios,2026,Yuca,15709.6,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Yuca,12517.6,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Yuca,12638.9,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Yuca,12722.2,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Yuca,12841.0,Ene-Dic,2025: Neutro
+Nacional,2026,Yuca,12741.5,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Yuca,14938.1,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Yuca,14742.0,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Yuca,15121.4,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Yuca,15245.1,Ene-Dic,2025: Neutro
+Pasco,2026,Yuca,15361.5,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Yuca,8139.3,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Yuca,8115.8,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Yuca,8326.5,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Yuca,8512.6,Ene-Dic,2025: Neutro
+Piura,2026,Yuca,8084.0,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Yuca,18344.2,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Yuca,19510.7,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Yuca,20942.9,Ene-Dic,2024: Transición a Neutro
+Puno,2025,Yuca,20386.9,Ene-Dic,2025: Neutro
+Puno,2026,Yuca,20406.8,Ene-Set,2026: Actual (Ene-Set)
+San Martín,2022,Yuca,17271.3,Ene-Dic,2022: Neutro / La Niña
+San Martín,2023,Yuca,16916.2,Ene-Dic,2023: El Niño Fuerte
+San Martín,2024,Yuca,17202.2,Ene-Dic,2024: Transición a Neutro
+San Martín,2025,Yuca,17060.7,Ene-Dic,2025: Neutro
+San Martín,2026,Yuca,17042.6,Ene-Set,2026: Actual (Ene-Set)
+Tumbes,2022,Yuca,18336.9,Ene-Dic,2022: Neutro / La Niña
+Tumbes,2023,Yuca,19025.4,Ene-Dic,2023: El Niño Fuerte
+Tumbes,2024,Yuca,19573.2,Ene-Dic,2024: Transición a Neutro
+Tumbes,2025,Yuca,19602.1,Ene-Dic,2025: Neutro
+Tumbes,2026,Yuca,19349.5,Ene-Set,2026: Actual (Ene-Set)
+Ucayali,2022,Yuca,12318.8,Ene-Dic,2022: Neutro / La Niña
+Ucayali,2023,Yuca,12294.1,Ene-Dic,2023: El Niño Fuerte
+Ucayali,2024,Yuca,12242.0,Ene-Dic,2024: Transición a Neutro
+Ucayali,2025,Yuca,12351.3,Ene-Dic,2025: Neutro
+Ucayali,2026,Yuca,12275.5,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Yuca,21032.5,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Yuca,20818.1,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Yuca,20880.0,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Yuca,20747.7,Ene-Dic,2025: Neutro
+Áncash,2026,Yuca,20586.1,Ene-Set,2026: Actual (Ene-Set)
+Amazonas,2022,Zanahoria,10753.3,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Zanahoria,10798.0,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Zanahoria,11026.7,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Zanahoria,10757.4,Ene-Dic,2025: Neutro
+Amazonas,2026,Zanahoria,10429.1,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Zanahoria,8573.7,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Zanahoria,10120.5,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Zanahoria,11557.0,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Zanahoria,10032.0,Ene-Dic,2025: Neutro
+Apurímac,2026,Zanahoria,12178.0,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Zanahoria,44283.8,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Zanahoria,44250.7,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Zanahoria,45636.8,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Zanahoria,45186.9,Ene-Dic,2025: Neutro
+Arequipa,2026,Zanahoria,44399.9,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Zanahoria,9909.1,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Zanahoria,10333.3,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Zanahoria,10405.0,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Zanahoria,11600.0,Ene-Dic,2025: Neutro
+Ayacucho,2026,Zanahoria,11323.3,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Zanahoria,10508.2,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Zanahoria,10775.1,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Zanahoria,10663.4,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Zanahoria,11333.5,Ene-Dic,2025: Neutro
+Cajamarca,2026,Zanahoria,12310.6,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Zanahoria,12316.1,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Zanahoria,11796.8,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Zanahoria,12180.6,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Zanahoria,12225.6,Ene-Dic,2025: Neutro
+Cusco,2026,Zanahoria,13094.8,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Zanahoria,12853.3,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Zanahoria,12918.1,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Zanahoria,11261.5,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Zanahoria,12200.0,Ene-Dic,2025: Neutro
+Huancavelica,2026,Zanahoria,12269.0,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Zanahoria,22848.3,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Zanahoria,22850.3,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Zanahoria,22251.9,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Zanahoria,22368.6,Ene-Dic,2025: Neutro
+Huánuco,2026,Zanahoria,22126.1,Ene-Set,2026: Actual (Ene-Set)
+Ica,2022,Zanahoria,19430.0,Ene-Dic,2022: Neutro / La Niña
+Ica,2024,Zanahoria,17346.2,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Zanahoria,17073.8,Ene-Dic,2025: Neutro
+Ica,2026,Zanahoria,16420.0,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Zanahoria,24994.1,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Zanahoria,26758.1,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Zanahoria,27121.5,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Zanahoria,29484.0,Ene-Dic,2025: Neutro
+Junín,2026,Zanahoria,30923.8,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Zanahoria,17511.2,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Zanahoria,17744.8,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Zanahoria,17037.9,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Zanahoria,17477.5,Ene-Dic,2025: Neutro
+La Libertad,2026,Zanahoria,16150.7,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Zanahoria,13441.2,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Zanahoria,14280.7,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Zanahoria,17813.1,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Zanahoria,17707.3,Ene-Dic,2025: Neutro
+Lambayeque,2026,Zanahoria,16400.0,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Zanahoria,24033.9,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Zanahoria,22974.8,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Zanahoria,24010.5,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Zanahoria,24259.5,Ene-Dic,2025: Neutro
+Lima,2026,Zanahoria,24065.6,Ene-Set,2026: Actual (Ene-Set)
+Lima Metropolitana,2022,Zanahoria,13141.4,Ene-Dic,2022: Neutro / La Niña
+Lima Metropolitana,2023,Zanahoria,13675.0,Ene-Dic,2023: El Niño Fuerte
+Lima Metropolitana,2024,Zanahoria,13747.5,Ene-Dic,2024: Transición a Neutro
+Lima Metropolitana,2025,Zanahoria,17228.0,Ene-Dic,2025: Neutro
+Lima Metropolitana,2026,Zanahoria,14132.5,Ene-Set,2026: Actual (Ene-Set)
+Moquegua,2022,Zanahoria,28930.8,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2023,Zanahoria,32111.1,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Zanahoria,18750.0,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Zanahoria,16063.2,Ene-Dic,2025: Neutro
+Moquegua,2026,Zanahoria,27617.9,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Zanahoria,24617.3,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Zanahoria,24949.7,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Zanahoria,24770.1,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Zanahoria,25703.2,Ene-Dic,2025: Neutro
+Nacional,2026,Zanahoria,25846.0,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Zanahoria,13783.9,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Zanahoria,14263.0,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Zanahoria,14457.6,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Zanahoria,15141.8,Ene-Dic,2025: Neutro
+Pasco,2026,Zanahoria,15033.9,Ene-Set,2026: Actual (Ene-Set)
+Piura,2022,Zanahoria,5142.9,Ene-Dic,2022: Neutro / La Niña
+Piura,2023,Zanahoria,4096.3,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Zanahoria,4190.1,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Zanahoria,3544.8,Ene-Dic,2025: Neutro
+Piura,2026,Zanahoria,11000.0,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Zanahoria,8718.8,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Zanahoria,8282.4,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Zanahoria,5269.2,Ene-Dic,2024: Transición a Neutro
+Puno,2025,Zanahoria,6800.0,Ene-Dic,2025: Neutro
+Puno,2026,Zanahoria,10014.3,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Zanahoria,20600.9,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Zanahoria,20674.4,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Zanahoria,20955.2,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Zanahoria,20997.1,Ene-Dic,2025: Neutro
+Áncash,2026,Zanahoria,20513.9,Ene-Set,2026: Actual (Ene-Set)
+Amazonas,2022,Zapallo,9049.8,Ene-Dic,2022: Neutro / La Niña
+Amazonas,2023,Zapallo,9721.5,Ene-Dic,2023: El Niño Fuerte
+Amazonas,2024,Zapallo,9564.3,Ene-Dic,2024: Transición a Neutro
+Amazonas,2025,Zapallo,10218.7,Ene-Dic,2025: Neutro
+Amazonas,2026,Zapallo,8845.3,Ene-Set,2026: Actual (Ene-Set)
+Apurímac,2022,Zapallo,18281.2,Ene-Dic,2022: Neutro / La Niña
+Apurímac,2023,Zapallo,20286.6,Ene-Dic,2023: El Niño Fuerte
+Apurímac,2024,Zapallo,21711.3,Ene-Dic,2024: Transición a Neutro
+Apurímac,2025,Zapallo,19734.1,Ene-Dic,2025: Neutro
+Apurímac,2026,Zapallo,19315.3,Ene-Set,2026: Actual (Ene-Set)
+Arequipa,2022,Zapallo,37173.0,Ene-Dic,2022: Neutro / La Niña
+Arequipa,2023,Zapallo,37034.5,Ene-Dic,2023: El Niño Fuerte
+Arequipa,2024,Zapallo,43051.4,Ene-Dic,2024: Transición a Neutro
+Arequipa,2025,Zapallo,41544.1,Ene-Dic,2025: Neutro
+Arequipa,2026,Zapallo,43076.6,Ene-Set,2026: Actual (Ene-Set)
+Ayacucho,2022,Zapallo,14316.5,Ene-Dic,2022: Neutro / La Niña
+Ayacucho,2023,Zapallo,13238.8,Ene-Dic,2023: El Niño Fuerte
+Ayacucho,2024,Zapallo,15000.0,Ene-Dic,2024: Transición a Neutro
+Ayacucho,2025,Zapallo,19770.8,Ene-Dic,2025: Neutro
+Ayacucho,2026,Zapallo,19207.9,Ene-Set,2026: Actual (Ene-Set)
+Cajamarca,2022,Zapallo,15510.0,Ene-Dic,2022: Neutro / La Niña
+Cajamarca,2023,Zapallo,15383.9,Ene-Dic,2023: El Niño Fuerte
+Cajamarca,2024,Zapallo,15232.2,Ene-Dic,2024: Transición a Neutro
+Cajamarca,2025,Zapallo,14528.8,Ene-Dic,2025: Neutro
+Cajamarca,2026,Zapallo,15696.6,Ene-Set,2026: Actual (Ene-Set)
+Cusco,2022,Zapallo,19764.7,Ene-Dic,2022: Neutro / La Niña
+Cusco,2023,Zapallo,18900.0,Ene-Dic,2023: El Niño Fuerte
+Cusco,2024,Zapallo,20093.2,Ene-Dic,2024: Transición a Neutro
+Cusco,2025,Zapallo,18178.6,Ene-Dic,2025: Neutro
+Cusco,2026,Zapallo,20300.8,Ene-Set,2026: Actual (Ene-Set)
+Huancavelica,2022,Zapallo,14840.7,Ene-Dic,2022: Neutro / La Niña
+Huancavelica,2023,Zapallo,13655.6,Ene-Dic,2023: El Niño Fuerte
+Huancavelica,2024,Zapallo,14621.5,Ene-Dic,2024: Transición a Neutro
+Huancavelica,2025,Zapallo,17273.5,Ene-Dic,2025: Neutro
+Huancavelica,2026,Zapallo,17420.0,Ene-Set,2026: Actual (Ene-Set)
+Huánuco,2022,Zapallo,26774.5,Ene-Dic,2022: Neutro / La Niña
+Huánuco,2023,Zapallo,26028.7,Ene-Dic,2023: El Niño Fuerte
+Huánuco,2024,Zapallo,26741.9,Ene-Dic,2024: Transición a Neutro
+Huánuco,2025,Zapallo,28516.9,Ene-Dic,2025: Neutro
+Huánuco,2026,Zapallo,28333.8,Ene-Set,2026: Actual (Ene-Set)
+Ica,2022,Zapallo,33720.0,Ene-Dic,2022: Neutro / La Niña
+Ica,2023,Zapallo,33344.7,Ene-Dic,2023: El Niño Fuerte
+Ica,2024,Zapallo,34742.2,Ene-Dic,2024: Transición a Neutro
+Ica,2025,Zapallo,36320.5,Ene-Dic,2025: Neutro
+Ica,2026,Zapallo,38129.7,Ene-Set,2026: Actual (Ene-Set)
+Junín,2022,Zapallo,14537.3,Ene-Dic,2022: Neutro / La Niña
+Junín,2023,Zapallo,14251.4,Ene-Dic,2023: El Niño Fuerte
+Junín,2024,Zapallo,14512.4,Ene-Dic,2024: Transición a Neutro
+Junín,2025,Zapallo,14883.6,Ene-Dic,2025: Neutro
+Junín,2026,Zapallo,16079.6,Ene-Set,2026: Actual (Ene-Set)
+La Libertad,2022,Zapallo,28531.9,Ene-Dic,2022: Neutro / La Niña
+La Libertad,2023,Zapallo,33539.1,Ene-Dic,2023: El Niño Fuerte
+La Libertad,2024,Zapallo,32625.3,Ene-Dic,2024: Transición a Neutro
+La Libertad,2025,Zapallo,31412.3,Ene-Dic,2025: Neutro
+La Libertad,2026,Zapallo,34245.8,Ene-Set,2026: Actual (Ene-Set)
+Lambayeque,2022,Zapallo,25423.7,Ene-Dic,2022: Neutro / La Niña
+Lambayeque,2023,Zapallo,31252.1,Ene-Dic,2023: El Niño Fuerte
+Lambayeque,2024,Zapallo,31872.5,Ene-Dic,2024: Transición a Neutro
+Lambayeque,2025,Zapallo,37023.3,Ene-Dic,2025: Neutro
+Lambayeque,2026,Zapallo,32236.2,Ene-Set,2026: Actual (Ene-Set)
+Lima,2022,Zapallo,26849.2,Ene-Dic,2022: Neutro / La Niña
+Lima,2023,Zapallo,29166.7,Ene-Dic,2023: El Niño Fuerte
+Lima,2024,Zapallo,26124.3,Ene-Dic,2024: Transición a Neutro
+Lima,2025,Zapallo,29127.8,Ene-Dic,2025: Neutro
+Lima,2026,Zapallo,27976.6,Ene-Set,2026: Actual (Ene-Set)
+Lima Metropolitana,2022,Zapallo,32309.7,Ene-Dic,2022: Neutro / La Niña
+Lima Metropolitana,2023,Zapallo,30929.4,Ene-Dic,2023: El Niño Fuerte
+Lima Metropolitana,2024,Zapallo,31150.8,Ene-Dic,2024: Transición a Neutro
+Lima Metropolitana,2025,Zapallo,31910.0,Ene-Dic,2025: Neutro
+Lima Metropolitana,2026,Zapallo,34354.5,Ene-Set,2026: Actual (Ene-Set)
+Loreto,2022,Zapallo,7108.6,Ene-Dic,2022: Neutro / La Niña
+Loreto,2023,Zapallo,7117.2,Ene-Dic,2023: El Niño Fuerte
+Loreto,2024,Zapallo,7124.3,Ene-Dic,2024: Transición a Neutro
+Loreto,2025,Zapallo,7076.9,Ene-Dic,2025: Neutro
+Loreto,2026,Zapallo,6670.0,Ene-Set,2026: Actual (Ene-Set)
+Madre de Dios,2026,Zapallo,12480.0,Ene-Set,2026: Actual (Ene-Set)
+Moquegua,2022,Zapallo,22153.5,Ene-Dic,2022: Neutro / La Niña
+Moquegua,2023,Zapallo,19156.3,Ene-Dic,2023: El Niño Fuerte
+Moquegua,2024,Zapallo,24940.8,Ene-Dic,2024: Transición a Neutro
+Moquegua,2025,Zapallo,25053.7,Ene-Dic,2025: Neutro
+Moquegua,2026,Zapallo,29693.0,Ene-Set,2026: Actual (Ene-Set)
+Nacional,2022,Zapallo,26762.2,Ene-Dic,2022: Neutro / La Niña
+Nacional,2023,Zapallo,26713.5,Ene-Dic,2023: El Niño Fuerte
+Nacional,2024,Zapallo,28021.9,Ene-Dic,2024: Transición a Neutro
+Nacional,2025,Zapallo,28013.5,Ene-Dic,2025: Neutro
+Nacional,2026,Zapallo,27500.6,Ene-Set,2026: Actual (Ene-Set)
+Pasco,2022,Zapallo,23450.6,Ene-Dic,2022: Neutro / La Niña
+Pasco,2023,Zapallo,24896.3,Ene-Dic,2023: El Niño Fuerte
+Pasco,2024,Zapallo,22973.2,Ene-Dic,2024: Transición a Neutro
+Pasco,2025,Zapallo,24581.9,Ene-Dic,2025: Neutro
+Pasco,2026,Zapallo,23655.6,Ene-Set,2026: Actual (Ene-Set)
+Piura,2023,Zapallo,2653.8,Ene-Dic,2023: El Niño Fuerte
+Piura,2024,Zapallo,3423.7,Ene-Dic,2024: Transición a Neutro
+Piura,2025,Zapallo,3408.7,Ene-Dic,2025: Neutro
+Piura,2026,Zapallo,4897.0,Ene-Set,2026: Actual (Ene-Set)
+Puno,2022,Zapallo,10093.5,Ene-Dic,2022: Neutro / La Niña
+Puno,2023,Zapallo,10019.4,Ene-Dic,2023: El Niño Fuerte
+Puno,2024,Zapallo,10166.3,Ene-Dic,2024: Transición a Neutro
+Puno,2025,Zapallo,9899.1,Ene-Dic,2025: Neutro
+Puno,2026,Zapallo,9033.8,Ene-Set,2026: Actual (Ene-Set)
+San Martín,2022,Zapallo,6900.0,Ene-Dic,2022: Neutro / La Niña
+San Martín,2023,Zapallo,7309.1,Ene-Dic,2023: El Niño Fuerte
+San Martín,2024,Zapallo,10644.4,Ene-Dic,2024: Transición a Neutro
+San Martín,2025,Zapallo,11200.0,Ene-Dic,2025: Neutro
+San Martín,2026,Zapallo,11150.0,Ene-Set,2026: Actual (Ene-Set)
+Tacna,2022,Zapallo,39017.5,Ene-Dic,2022: Neutro / La Niña
+Tacna,2023,Zapallo,35758.1,Ene-Dic,2023: El Niño Fuerte
+Tacna,2024,Zapallo,35052.1,Ene-Dic,2024: Transición a Neutro
+Tacna,2025,Zapallo,34140.4,Ene-Dic,2025: Neutro
+Tacna,2026,Zapallo,35481.7,Ene-Set,2026: Actual (Ene-Set)
+Tumbes,2022,Zapallo,12647.1,Ene-Dic,2022: Neutro / La Niña
+Tumbes,2023,Zapallo,10384.6,Ene-Dic,2023: El Niño Fuerte
+Tumbes,2024,Zapallo,10712.2,Ene-Dic,2024: Transición a Neutro
+Tumbes,2025,Zapallo,8240.0,Ene-Dic,2025: Neutro
+Tumbes,2026,Zapallo,8984.1,Ene-Set,2026: Actual (Ene-Set)
+Ucayali,2022,Zapallo,22736.3,Ene-Dic,2022: Neutro / La Niña
+Ucayali,2023,Zapallo,22263.3,Ene-Dic,2023: El Niño Fuerte
+Ucayali,2024,Zapallo,18651.6,Ene-Dic,2024: Transición a Neutro
+Ucayali,2025,Zapallo,19393.4,Ene-Dic,2025: Neutro
+Ucayali,2026,Zapallo,18200.0,Ene-Set,2026: Actual (Ene-Set)
+Áncash,2022,Zapallo,41014.4,Ene-Dic,2022: Neutro / La Niña
+Áncash,2023,Zapallo,41582.1,Ene-Dic,2023: El Niño Fuerte
+Áncash,2024,Zapallo,41687.9,Ene-Dic,2024: Transición a Neutro
+Áncash,2025,Zapallo,41506.0,Ene-Dic,2025: Neutro
+Áncash,2026,Zapallo,39958.2,Ene-Set,2026: Actual (Ene-Set)
