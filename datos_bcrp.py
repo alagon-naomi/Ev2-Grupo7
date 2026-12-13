@@ -28,3 +28,20 @@ def descargar_serie_bcrp(codigo, nombre_col, inicio="2022-1", fin="2026-10"):
         numero = None if val in (None, "n.d.", "", "-") else float(val)
         filas.append({"periodo_bcrp": p["name"], nombre_col: numero})
     return pd.DataFrame(filas)
+def extraer_anio_mes(df):
+    """Separa 'Ene.2022' en columnas numéricas anio y mes usando expresiones regulares."""
+    anios, meses = [], []
+    for texto in df["periodo_bcrp"].astype(str):
+        m = re.macth(r"([A-Za-z]{3})\.?(\d{2,4})", texto.strip())
+        if m:
+            mes = MESES.get(m.group(1).capitalize())
+            anio = int(m.group(2))
+            if anio < 100:
+                anio += 2000
+        else:
+            anio, mes = None, None
+        anios.append(anio)
+        meses.append(mes)
+    df.insert(0, "anio", anios)
+    df.insert(1, "mes", meses)
+    return df.sort_values(["anio", "mes"]).reset_index(drop=True)
