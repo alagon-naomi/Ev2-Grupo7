@@ -1,0 +1,8 @@
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+.DS_Store
+_respaldo_local/
+CLASES_TEORIA/
+PROYECTO.docx
