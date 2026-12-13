@@ -156,3 +156,83 @@ with tab1:
             "más marcadas —como abril de 2023 y setiembre de 2026— coinciden con los picos de calentamiento costero, "
             "mientras que en 2024 se registró un rebote importante tras la moderación del clima."
         )
+
+# SECCIÓN 2: PRODUCCIÓN EN CAMPO Y CULTIVOS VULNERABLES
+
+with tab2:
+    st.subheader("Rendimiento en el campo y regiones más sensibles al clima")
+    st.info(
+        "**¿Qué significa el rendimiento por hectárea (`kg/ha`)?** Indica cuántos kilogramos de cultivo se "
+        "cosechan por cada hectárea sembrada. Una caída frente a un año normal evidencia que el estrés térmico, "
+        "las lluvias extremas o la falta de agua redujeron la productividad en las chacras."
+    )
+
+    c_f1, c_f2 = st.columns(2)
+    cultivos = sorted(rend["cultivo"].unique())
+    idx_papa = cultivos.index("Papa") if "Papa" in cultivos else 0
+    cultivo_sel = c_f1.selectbox("Explora un cultivo:", cultivos, index=idx_papa)
+
+    regiones = sorted(rend[rend["cultivo"] == cultivo_sel]["region"].unique())
+    idx_nac = regiones.index("Nacional") if "Nacional" in regiones else 0
+    region_sel = c_f2.selectbox("Región a consultar:", regiones, index=idx_nac)
+
+    col_izq, col_der = st.columns(2)
+
+    # Evolución 2022-2026 del cultivo 
+    with col_izq:
+        with st.container(border=True):
+            df_ev = rend[(rend["cultivo"] == cultivo_sel) & (rend["region"] == region_sel)].sort_values("anio").copy()
+            df_ev["etiqueta"] = df_ev["anio"].astype(str)
+            df_ev.loc[df_ev["periodo"] == "Ene-Set", "etiqueta"] = "2026 (Ene-Set)"
+            r_min, r_max = int(df_ev["anio"].min()), int(df_ev["anio"].max())
+
+            fig3 = px.bar(
+                df_ev,
+                x="etiqueta",
+                y="rendimiento_kg_ha",
+                color="condicion_clima",
+                color_discrete_map=COLORES_ANIO,
+                text_auto=",.0f",
+                title=f"Rendimiento de {cultivo_sel} en {region_sel} ({r_min}–{r_max})",
+                labels={"etiqueta": "Año", "rendimiento_kg_ha": "Rendimiento (kg/ha)", "condicion_clima": "Clima"},
+            )
+            fig3.update_xaxes(type="category")
+            st.plotly_chart(fig3, width="stretch")
+            st.write(
+                f"Este seguimiento muestra la estabilidad productiva de **{cultivo_sel}** en **{region_sel}**. "
+                "Una disminución en 2023 refleja el impacto directo de las anomalías climáticas en campo, mientras que "
+                "los años 2024 a 2026 permiten evaluar si el rendimiento recuperó sus niveles habituales "
+                "*(2026 corresponde al avance enero–setiembre)*."
+            )
+
+    # Impacto 2023 vs 2022 por región 
+    with col_der:
+        with st.container(border=True):
+            df_2223 = rend[(rend["cultivo"] == cultivo_sel) & (rend["anio"].isin([2022, 2023])) & (rend["region"] != "Nacional")]
+            tabla = df_2223.pivot(index="region", columns="anio", values="rendimiento_kg_ha").dropna()
+
+            if 2022 in tabla.columns and 2023 in tabla.columns and not tabla.empty:
+                tabla["var_pct"] = ((tabla[2023] - tabla[2022]) / tabla[2022] * 100).round(1)
+                tabla = tabla.reset_index().sort_values("var_pct")
+                tabla["resultado"] = tabla["var_pct"].apply(lambda v: "Caída en 2023" if v < 0 else "Subida en 2023")
+
+                fig4 = px.bar(
+                    tabla,
+                    x="var_pct",
+                    y="region",
+                    orientation="h",
+                    color="resultado",
+                    color_discrete_map={"Caída en 2023": "#dc2626", "Subida en 2023": "#16a34a"},
+                    text="var_pct",
+                    title=f"Variación del rendimiento de {cultivo_sel} durante El Niño 2023 (%)",
+                    labels={"var_pct": "Variación % (2023 vs. 2022)", "region": "Región", "resultado": "Impacto"},
+                )
+                fig4.update_traces(texttemplate="%{text:+.1f}%", textposition="outside")
+                fig4.add_vline(x=0, line_color="#475569")
+                st.plotly_chart(fig4, width="stretch")
+                st.write(
+                    "El Fenómeno El Niño no afecta igual a todo el territorio. Las barras rojas señalan los "
+                    "departamentos donde el rendimiento retrocedió en 2023 frente a 2022."
+                )
+            else:
+                st.warning("No hay suficientes datos simultáneos de 2022 y 2023 para este cultivo.")
