@@ -236,3 +236,103 @@ with tab2:
                 )
             else:
                 st.warning("No hay suficientes datos simultáneos de 2022 y 2023 para este cultivo.")
+
+# SECCIÓN 3: AGROEXPORTACIONES
+
+with tab3:
+    st.subheader("Comportamiento de las agroexportaciones frente a El Niño")
+    st.info(
+        "**Toneladas vs. dólares: ** El **Volumen (t)** mide la cantidad física enviada al exterior, "
+        "mientras que el **Valor FOB (Miles USD)** registra el ingreso económico generado. "
+        "Ambos indicadores pueden moverse en sentidos opuestos cuando la menor cosecha eleva los precios internacionales."
+    )
+
+    exp_anual = exp[exp["periodo"] == "Ene-Dic"]
+    exp_parcial = exp[exp["periodo"] == "Ene-Set"]
+
+    top_productos = (
+        exp_anual[exp_anual["metrica"] == "Valor FOB (Miles USD)"]
+        .groupby("producto")["valor"]
+        .mean()
+        .sort_values(ascending=False)
+        .head(15)
+        .index.tolist()
+    )
+
+    e_f1, e_f2 = st.columns(2)
+    metrica_sel = e_f1.radio("Indicador a comparar:", ["Volumen (t)", "Valor FOB (Miles USD)"], horizontal=True)
+    prod_sel = e_f2.selectbox("Producto agroexportador:", top_productos, index=0)
+
+    # Evolución anual 2022-2025 y Ene-Set 2025 vs 2026
+    with st.container(border=True):
+        col_e1, col_e2 = st.columns([2, 1])
+        with col_e1:
+            df_ea = exp_anual[(exp_anual["producto"] == prod_sel) & (exp_anual["metrica"] == metrica_sel)].sort_values("anio")
+            e_min, e_max = int(df_ea["anio"].min()), int(df_ea["anio"].max())
+            fig5a = px.bar(
+                df_ea,
+                x=df_ea["anio"].astype(str),
+                y="valor",
+                color="condicion_clima",
+                color_discrete_map=COLORES_ANIO,
+                text_auto=",.0f",
+                title=f"{prod_sel}: evolución anual completa ({e_min}–{e_max})",
+                labels={"x": "Año", "valor": metrica_sel, "condicion_clima": "Clima"},
+            )
+            fig5a.update_xaxes(type="category")
+            st.plotly_chart(fig5a, width="stretch")
+
+        with col_e2:
+            df_ep = exp_parcial[(exp_parcial["producto"] == prod_sel) & (exp_parcial["metrica"] == metrica_sel)].sort_values("anio")
+            if not df_ep.empty:
+                fig5b = px.bar(
+                    df_ep,
+                    x=df_ep["anio"].astype(str),
+                    y="valor",
+                    color=df_ep["anio"].astype(str),
+                    color_discrete_map={"2025": "#0284c7", "2026": "#f97316"},
+                    text_auto=",.0f",
+                    title="Avance enero–setiembre (2025 vs. 2026)",
+                    labels={"x": "Año (Ene–Set)", "valor": metrica_sel},
+                )
+                fig5b.update_xaxes(type="category")
+                fig5b.update_layout(showlegend=False)
+                st.plotly_chart(fig5b, width="stretch")
+            else:
+                st.info("Sin dato en el corte Ene–Set 2026 para este producto.")
+
+        st.warning(
+            "Nota metodológica: como 2026 solo cuenta con registros hasta setiembre, el gráfico derecho "
+            "compara enero–setiembre de 2026 contra el mismo tramo de 2025 para evaluar periodos equivalentes."
+        )
+
+    # 8 productos en El Niño 2023 vs 2022 
+    top8 = top_productos[:8]
+    df_e23 = exp_anual[(exp_anual["producto"].isin(top8)) & (exp_anual["anio"].isin([2022, 2023]))]
+    piv_e = df_e23.pivot_table(index=["producto", "metrica"], columns="anio", values="valor").dropna()
+
+    if 2022 in piv_e.columns and 2023 in piv_e.columns:
+        with st.container(border=True):
+            piv_e["var_pct"] = ((piv_e[2023] - piv_e[2022]) / piv_e[2022] * 100).round(1)
+            piv_e = piv_e.reset_index()
+
+            fig6 = px.bar(
+                piv_e,
+                x="producto",
+                y="var_pct",
+                color="metrica",
+                barmode="group",
+                color_discrete_map={"Volumen (t)": "#dc2626", "Valor FOB (Miles USD)": "#2563eb"},
+                text="var_pct",
+                title="Volumen enviado vs. ingresos (FOB) durante El Niño 2023 (Top 8)",
+                labels={"producto": "Producto", "var_pct": "Variación % (2023 vs. 2022)", "metrica": "Indicador"},
+            )
+            fig6.update_traces(texttemplate="%{text:+.1f}%", textposition="outside")
+            fig6.add_hline(y=0, line_color="#475569")
+            st.plotly_chart(fig6, width="stretch")
+            st.success(
+                "Un caso llamativo es el arándano: aunque el calor de 2023 redujo las toneladas exportadas en "
+                "**25.1%**, la menor oferta impulsó su precio internacional y permitió que los ingresos en dólares "
+                "crecieran **22.8%**. En cambio, productos como el mango y el café sufrieron retrocesos tanto en "
+                "volumen físico como en valor FOB."
+            )
