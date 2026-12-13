@@ -336,3 +336,53 @@ with tab3:
                 "crecieran **22.8%**. En cambio, productos como el mango y el café sufrieron retrocesos tanto en "
                 "volumen físico como en valor FOB."
             )
+
+# SECCIÓN 4: PRECIOS EN MERCADOS 
+with tab4:
+    st.subheader("Precios promedio al consumidor en las regiones del Perú")
+    st.info(
+        "**Del campo al mercado: brechas de precios en el Perú.** Los datos reflejan el precio minorista "
+        "(**S/ por kg**) registrado en las capitales de departamento al cierre de diciembre (2022–2025) y "
+        "en setiembre de 2026, permitiendo observar cómo llegan los cambios agrícolas al bolsillo familiar."
+    )
+
+    # Priorizar alimentos presentes en los 5 años
+    conteo = pre.groupby("producto")["anio"].nunique()
+    prods_5 = sorted(conteo[conteo >= 5].index.tolist())
+    otros = [p for p in sorted(pre["producto"].unique()) if p not in prods_5]
+    lista_alimentos = prods_5 + otros
+
+    idx_limon = lista_alimentos.index("Limón sutil") if "Limón sutil" in lista_alimentos else 0
+    p_f1, p_f2 = st.columns(2)
+    alimento_sel = p_f1.selectbox("Consulta un alimento:", lista_alimentos, index=idx_limon)
+
+    df_al = pre[pre["producto"] == alimento_sel]
+    anios_al = sorted(df_al["anio"].unique())
+    anio_sel = p_f2.selectbox("Año del reporte regional:", anios_al, index=len(anios_al) - 1)
+
+    col_p1, col_p2 = st.columns(2)
+
+    # Línea de precio promedio nacional 2022-2026
+    with col_p1:
+        with st.container(border=True):
+            prom_nac = df_al.groupby(["anio", "mes_corte"], as_index=False)["precio_soles"].mean().sort_values("anio")
+            prom_nac["precio_soles"] = prom_nac["precio_soles"].round(2)
+            p_min, p_max = int(prom_nac["anio"].min()), int(prom_nac["anio"].max())
+            rango_anios = f"{p_min}–{p_max}" if p_min != p_max else str(p_min)
+
+            fig7 = px.line(
+                prom_nac,
+                x="mes_corte",
+                y="precio_soles",
+                markers=True,
+                text="precio_soles",
+                title=f"Precio promedio nacional de {alimento_sel} ({rango_anios})",
+                labels={"mes_corte": "Corte oficial", "precio_soles": "Precio promedio (S/ por kg)"},
+            )
+            fig7.update_traces(texttemplate="S/ %{text:.2f}", textposition="top center")
+            st.plotly_chart(fig7, width="stretch")
+            st.write(
+                f"Esta trayectoria resume la evolución del precio promedio de **{alimento_sel}** en el país. "
+                "Las subidas fuertes suelen aparecer cuando una menor cosecha o interrupciones en el transporte "
+                "encarecen el abastecimiento en los mercados locales."
+            )
