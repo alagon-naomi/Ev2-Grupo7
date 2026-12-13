@@ -386,3 +386,40 @@ with tab4:
                 "Las subidas fuertes suelen aparecer cuando una menor cosecha o interrupciones en el transporte "
                 "encarecen el abastecimiento en los mercados locales."
             )
+    # Barras horizontales por departamento en el año elegido
+    with col_p2:
+        with st.container(border=True):
+            df_anio = df_al[df_al["anio"] == anio_sel].sort_values("precio_soles")
+            prom_anio = df_anio["precio_soles"].mean()
+            etiqueta_corte = df_anio["mes_corte"].iloc[0] if not df_anio.empty else str(anio_sel)
+
+            fig8 = px.bar(
+                df_anio,
+                x="precio_soles",
+                y="region",
+                orientation="h",
+                color="precio_soles",
+                color_continuous_scale="YlOrRd",
+                text="precio_soles",
+                title=f"Comparación regional de precios: {alimento_sel} ({etiqueta_corte})",
+                labels={"precio_soles": "Precio (S/ por kg)", "region": "Región"},
+            )
+            fig8.update_traces(texttemplate="S/ %{text:.2f}", textposition="outside")
+            fig8.add_vline(
+                x=prom_anio,
+                line_dash="dash",
+                line_color="#dc2626",
+                annotation_text=f"Promedio: S/ {prom_anio:.2f}",
+                annotation_position="bottom right",
+            )
+            fig8.update_layout(coloraxis_showscale=False, height=460)
+            st.plotly_chart(fig8, width="stretch")
+            if not df_anio.empty:
+                cara = df_anio.iloc[-1]
+                barata = df_anio.iloc[0]
+                st.success(
+                    f"En {etiqueta_corte}, el precio más alto se registró en **{cara['region']}** "
+                    f"(S/ {cara['precio_soles']:.2f}/kg) y el más bajo en **{barata['region']}** "
+                    f"(S/ {barata['precio_soles']:.2f}/kg), reflejando diferencias en cercanía a zonas "
+                    "productoras y costos de traslado."
+                )
