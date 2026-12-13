@@ -1,9 +1,3 @@
-r"""
-Dashboard: Impacto del Fenómeno El Niño en la Agricultura del Perú (2022-2026)
-Ejecutar:
-    .venv\Scripts\streamlit.exe run dashboard.py
-"""
-
 import pandas as pd
 import plotly.express as px
 import streamlit as st
@@ -386,7 +380,7 @@ with tab4:
                 "Las subidas fuertes suelen aparecer cuando una menor cosecha o interrupciones en el transporte "
                 "encarecen el abastecimiento en los mercados locales."
             )
-    # Barras horizontales por departamento en el año elegido
+    # Barras horizontales por departamento 
     with col_p2:
         with st.container(border=True):
             df_anio = df_al[df_al["anio"] == anio_sel].sort_values("precio_soles")
