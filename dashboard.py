@@ -106,3 +106,53 @@ tab1, tab2, tab3, tab4 = st.tabs([
     "Agroexportaciones",
     "Precios en Mercados",
 ])
+
+
+# SECCIÓN 1: CLIMA EL NIÑO Y ECONOMÍA AGRÍCOLA
+
+with tab1:
+    st.subheader("Temperatura del mar y desempeño del sector agrícola")
+    st.info(
+        "**¿Qué mide el índice Niño 1+2?** Registra cuántos grados centígrados (°C) más caliente o más frío "
+        "se encuentra el mar frente a la costa peruana respecto a su promedio histórico. Cuando supera "
+        "**+1.7 °C** se configura un episodio de **Niño Fuerte**, capaz de alterar lluvias, temperaturas y cosechas."
+    )
+
+    # Anomalía Niño 1+2
+    with st.container(border=True):
+        fig1 = px.bar(
+            cb,
+            x="fecha",
+            y="anom_nino12",
+            color="estado_el_nino",
+            color_discrete_map=COLORES_CLIMA,
+            title="Temperatura del mar frente a la costa peruana (Índice Niño 1+2, 2022–2026)",
+            labels={"fecha": "Mes", "anom_nino12": "Anomalía (°C)", "estado_el_nino": "Estado climático"},
+        )
+        fig1.add_hline(y=1.7, line_dash="dash", line_color="#dc2626", annotation_text="Niño Fuerte (+1.7 °C)")
+        st.plotly_chart(fig1, width="stretch")
+        st.write(
+            "A lo largo de estos cinco años se distinguen claramente dos momentos críticos frente al litoral. "
+            "Mientras que en 2022 predominaron aguas frías y condiciones neutras, desde marzo de 2023 el mar "
+            "superó ampliamente el umbral de Niño Fuerte (+1.7 °C). Tras un periodo más estable entre 2024 y 2025, "
+            "los registros de 2026 vuelven a mostrar un calentamiento pronunciado."
+        )
+
+    # PBI Agrícola (%)
+    with st.container(border=True):
+        fig2 = px.line(
+            cb,
+            x="fecha",
+            y="pbi_agricola_var_pct",
+            markers=True,
+            title="Evolución mensual del PBI Agrícola del Perú (% interanual)",
+            labels={"fecha": "Mes", "pbi_agricola_var_pct": "Variación % interanual"},
+        )
+        fig2.add_hline(y=0, line_dash="dash", line_color="#dc2626", annotation_text="0% (sin crecimiento)")
+        st.plotly_chart(fig2, width="stretch")
+        st.write(
+            "Cuando la línea desciende por debajo de 0%, el sector agrícola produjo menos que en el mismo mes "
+            "del año previo. Al contrastar esta serie con la temperatura del mar, se observa que las contracciones "
+            "más marcadas —como abril de 2023 y setiembre de 2026— coinciden con los picos de calentamiento costero, "
+            "mientras que en 2024 se registró un rebote importante tras la moderación del clima."
+        )
