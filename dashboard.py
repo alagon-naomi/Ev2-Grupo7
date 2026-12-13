@@ -236,7 +236,7 @@ with tab2:
 with tab3:
     st.subheader("Comportamiento de las agroexportaciones frente a El Niño")
     st.info(
-        "**Toneladas vs. dólares: ** El **Volumen (t)** mide la cantidad física enviada al exterior, "
+        "**Toneladas vs. dólares:** El **Volumen (t)** mide la cantidad física enviada al exterior, "
         "mientras que el **Valor FOB (Miles USD)** registra el ingreso económico generado. "
         "Ambos indicadores pueden moverse en sentidos opuestos cuando la menor cosecha eleva los precios internacionales."
     )
@@ -296,7 +296,7 @@ with tab3:
                 st.info("Sin dato en el corte Ene–Set 2026 para este producto.")
 
         st.warning(
-            "Nota metodológica: como 2026 solo cuenta con registros hasta setiembre, el gráfico derecho "
+            "Nota: como 2026 solo cuenta con registros hasta setiembre, el gráfico derecho "
             "compara enero–setiembre de 2026 contra el mismo tramo de 2025 para evaluar periodos equivalentes."
         )
 
@@ -335,7 +335,7 @@ with tab3:
 with tab4:
     st.subheader("Precios promedio al consumidor en las regiones del Perú")
     st.info(
-        "**Del campo al mercado: brechas de precios en el Perú.** Los datos reflejan el precio minorista "
+        "**Brechas de precios en el Perú.** Los datos reflejan el precio minorista "
         "(**S/ por kg**) registrado en las capitales de departamento al cierre de diciembre (2022–2025) y "
         "en setiembre de 2026, permitiendo observar cómo llegan los cambios agrícolas al bolsillo familiar."
     )
