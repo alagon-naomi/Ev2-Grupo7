@@ -16,7 +16,6 @@ MESES = {
 
 
 def descargar_serie_bcrp(codigo, nombre_col, inicio="2022-1", fin="2026-10"):
-    """Consulta una serie en formato JSON desde la API oficial del BCRP."""
     url = f"https://estadisticas.bcrp.gob.pe/estadisticas/series/api/{codigo}/json/{inicio}/{fin}/esp"
     resp = requests.get(url, timeout=30)
     resp.raise_for_status()
@@ -28,11 +27,11 @@ def descargar_serie_bcrp(codigo, nombre_col, inicio="2022-1", fin="2026-10"):
         numero = None if val in (None, "n.d.", "", "-") else float(val)
         filas.append({"periodo_bcrp": p["name"], nombre_col: numero})
     return pd.DataFrame(filas)
+
 def extraer_anio_mes(df):
-    """Separa 'Ene.2022' en columnas numéricas anio y mes usando expresiones regulares."""
     anios, meses = [], []
     for texto in df["periodo_bcrp"].astype(str):
-        m = re.macth(r"([A-Za-z]{3})\.?(\d{2,4})", texto.strip())
+        m = re.match(r"([A-Za-z]{3})\.?(\d{2,4})", texto.strip())
         if m:
             mes = MESES.get(m.group(1).capitalize())
             anio = int(m.group(2))
